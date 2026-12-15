@@ -1,6 +1,8 @@
 # Local workspaces, browser profiles and machine-specific files
 .work/
 /output/playwright/
+/导览录屏/
+/heritage_run/original_4k/ui.mp4
 .env
 .env.*
 !.env.example
