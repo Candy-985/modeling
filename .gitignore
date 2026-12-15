@@ -25,7 +25,19 @@ frames/
 stage/
 /heritage_run/archive_pass/
 /heritage_run/fix39/pre/
+/heritage_run/fix39/patches/
+/heritage_run/fix39/speed/
+/heritage_run/fix39/snap[0-9]*.jpg
+/heritage_run/fix39/short_check.jpg
+/heritage_run/fix39/map_check.jpg
+/heritage_run/fix39/contact.jpg
+/heritage_run/fix39/court_mobile.jpg
+/heritage_run/fix39/guide_mini.jpg
+/heritage_run/fix39/qa_view.jpg
+/heritage_run/fix39/published.jpg
 /heritage_run/fix39/screens/
+/heritage_run/fix39/previous/
+/heritage_run/fix39/publish/
 /film_ref/encoded/
 /film_ref/batch*.txt
 
@@ -34,7 +46,7 @@ stage/
 /campus_run/*.jpg
 /campus_run/*.txt
 /one_take/tests/
-/one_take/inspect/
+/one_take/inspect/*.txt
 /one_take/*.jpg
 /one_take/verified.txt
 /film/*.jpg
@@ -49,7 +61,6 @@ stage/
 !/heritage_run/晨光全景.jpg
 !/heritage_run/碑刻近景.jpg
 !/heritage_run/翠亨校本部全景导览_4K.jpg
-/heritage_run/前30秒预览.mp4
 /heritage_run/*.txt
 !/heritage_run/*.base.txt
 !/heritage_run/SHA256.txt

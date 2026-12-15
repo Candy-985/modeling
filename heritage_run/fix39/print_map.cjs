@@ -1,0 +1,23 @@
+const {chromium}=require(process.env.LOCALAPPDATA+'/npm-cache/_npx/dea9475797100b20/node_modules/playwright-core')
+const {pathToFileURL}=require('url')
+const fs=require('fs'),path=require('path'),assert=require('assert')
+;(async()=>{
+ const browser=await chromium.launch({channel:'chrome',headless:true,args:['--mute-audio','--disable-gpu']})
+ try{
+  const page=await browser.newPage({viewport:{width:1920,height:1180},deviceScaleFactor:process.argv[2]?1:2})
+  await page.goto(pathToFileURL(path.join(__dirname,'翠亨全景.html')).href)
+  await page.addStyleTag({content:'.figure{width:1920px}'})
+  await page.evaluate(()=>document.fonts.ready)
+  await page.waitForFunction(()=>Array.from(document.images).every(i=>i.complete))
+  const f=page.locator('#pic')
+  const a=await f.locator('a').evaluateAll(arr=>arr.map(elem=>decodeURIComponent(elem.href.baseVal.split('#')[1])))
+  console.log(a.length,a.join(' '))
+  assert.equal(a.length,21)
+  const names=JSON.parse(fs.readFileSync(path.join(__dirname,'建筑导览.html'),'utf8').match(/const data=(.+);/)[1]).map(i=>i[0])
+  assert(a.every(n=>names.includes(n)))
+  await f.screenshot({path:path.join(__dirname,process.argv[2]?'panorama_check.jpg':'翠亨校本部全景导览_4K.jpg'),quality:96})
+  await page.locator('#toggle').click()
+  assert(!await page.locator('.art').isVisible())
+  console.log('OK')
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1})

@@ -1,0 +1,52 @@
+﻿序号,片区,名称,类别,经度 WGS84,纬度 WGS84,定位方式,地图原名,说明,地图来源链接,数据许可
+1,校园范围,中山纪念中学,边界,113.5166567,22.4473055,面内代表点,中山纪念中学,按地图学校范围显示，边界未实测。,https://www.openstreetmap.org/way/628857219,© OpenStreetMap contributors · ODbL 1.0
+2,纪念建筑与中山广场,中山广场,广场,113.5193577,22.4472204,面内代表点,中山广场,,https://www.openstreetmap.org/way/628947540,© OpenStreetMap contributors · ODbL 1.0
+3,纪念建筑与中山广场,逸仙堂,纪念建筑,113.5185825,22.4478709,面内代表点,逸仙堂,,https://www.openstreetmap.org/way/630760489,© OpenStreetMap contributors · ODbL 1.0
+4,纪念建筑与中山广场,皓东堂,纪念建筑,113.5189417,22.4471711,面内代表点,皓东堂,,https://www.openstreetmap.org/way/1240443282,© OpenStreetMap contributors · ODbL 1.0
+5,纪念建筑与中山广场,寿屏堂,纪念建筑,113.5193650,22.4476155,面内代表点,寿屏堂,,https://www.openstreetmap.org/way/630760485,© OpenStreetMap contributors · ODbL 1.0
+6,纪念建筑与中山广场,鹤龄堂,纪念建筑,113.5186748,22.4474092,面内代表点,鹤龄堂,,https://www.openstreetmap.org/way/630760488,© OpenStreetMap contributors · ODbL 1.0
+7,纪念建筑与中山广场,哲生堂,纪念建筑,113.5190968,22.4478560,面内代表点,哲生堂,,https://www.openstreetmap.org/way/630760486,© OpenStreetMap contributors · ODbL 1.0
+8,纪念建筑与中山广场,慕贞堂,纪念建筑,113.5181078,22.4473330,面内代表点,慕贞堂,,https://www.openstreetmap.org/way/630760494,© OpenStreetMap contributors · ODbL 1.0
+9,寿屏公园与山顶,寿屏公园,园林,113.5171930,22.4486021,面内代表点,寿屏公园,仅保留地图校园范围内的部分。,https://www.openstreetmap.org/way/1179675838,© OpenStreetMap contributors · ODbL 1.0
+10,寿屏公园与山顶,文昌阁,纪念建筑,113.5178605,22.4481316,面内代表点,文昌阁,,https://www.openstreetmap.org/way/630760496,© OpenStreetMap contributors · ODbL 1.0
+11,逸仙湖与庆龄广场,逸仙湖,水域,113.5166046,22.4468987,面内代表点,逸仙湖,,https://www.openstreetmap.org/way/630760445,© OpenStreetMap contributors · ODbL 1.0
+12,逸仙湖与庆龄广场,小兰溪,水域,113.5167708,22.4462416,最长连续段中点,小兰溪,,https://www.openstreetmap.org/way/1178248750,© OpenStreetMap contributors · ODbL 1.0
+13,逸仙湖与庆龄广场,庆龄广场,广场,113.5173001,22.4463383,面内代表点,庆龄广场,,https://www.openstreetmap.org/way/630760517,© OpenStreetMap contributors · ODbL 1.0
+14,逸仙湖与庆龄广场,庆龄堂（体育馆）,教学与场馆,113.5168068,22.4458108,面内代表点,体育馆（庆龄堂）,,https://www.openstreetmap.org/way/628947571,© OpenStreetMap contributors · ODbL 1.0
+15,逸仙湖与庆龄广场,小球馆,教学与场馆,113.5174764,22.4453169,面内代表点,小球馆,,https://www.openstreetmap.org/way/628947550,© OpenStreetMap contributors · ODbL 1.0
+16,逸仙湖与庆龄广场,图书馆,教学与场馆,113.5168957,22.4471976,面内代表点,图书馆,,https://www.openstreetmap.org/way/630760443,© OpenStreetMap contributors · ODbL 1.0
+17,逸仙湖与庆龄广场,科学馆,教学与场馆,113.5178774,22.4465471,面内代表点,科学馆,,https://www.openstreetmap.org/way/630760441,© OpenStreetMap contributors · ODbL 1.0
+18,逸仙湖与庆龄广场,物理楼,教学与场馆,113.5172968,22.4469907,面内代表点,物理楼,,https://www.openstreetmap.org/way/630760442,© OpenStreetMap contributors · ODbL 1.0
+19,逸仙湖与庆龄广场,校友楼,教学与场馆,113.5177762,22.4472154,面内代表点,校友楼,,https://www.openstreetmap.org/way/630760492,© OpenStreetMap contributors · ODbL 1.0
+20,逸仙湖与庆龄广场,校医室,生活设施,113.5172515,22.4474480,面内代表点,校医室,,https://www.openstreetmap.org/way/630760490,© OpenStreetMap contributors · ODbL 1.0
+21,兰溪湖与运动区,兰溪湖,水域,113.5187091,22.4450847,面内代表点,兰溪湖,,https://www.openstreetmap.org/way/628947545,© OpenStreetMap contributors · ODbL 1.0
+22,兰溪湖与运动区,状元桥,桥梁,113.5182454,22.4451860,桥面交点,状元桥,保留两条相交的桥面中心线。,https://www.openstreetmap.org/way/628947558 | https://www.openstreetmap.org/way/628947549,© OpenStreetMap contributors · ODbL 1.0
+23,兰溪湖与运动区,萧友梅艺术馆,教学与场馆,113.5194246,22.4451849,面内代表点,蕭友梅艺术館,,https://www.openstreetmap.org/way/1179675843,© OpenStreetMap contributors · ODbL 1.0
+24,兰溪湖与运动区,天象馆,教学与场馆,113.5191667,22.4462786,面内代表点,天象馆,,https://www.openstreetmap.org/way/628947543,© OpenStreetMap contributors · ODbL 1.0
+25,兰溪湖与运动区,书香园,园林,113.5187002,22.4439006,面内代表点,书香园,,https://www.openstreetmap.org/way/1312371944,© OpenStreetMap contributors · ODbL 1.0
+26,兰溪湖与运动区,香山书房,教学与场馆,113.5189398,22.4438916,面内代表点,香山书房,,https://www.openstreetmap.org/way/1312371956,© OpenStreetMap contributors · ODbL 1.0
+27,兰溪湖与运动区,丹心亭,纪念建筑,113.5210138,22.4444405,点标记,丹心亭,仅有点位，未绘制建筑外轮廓。,https://www.openstreetmap.org/node/12147274245,© OpenStreetMap contributors · ODbL 1.0
+28,哲生广场与生活区,哲生广场,广场,113.5156002,22.4479328,面内代表点,哲生广场,,https://www.openstreetmap.org/way/1179675846,© OpenStreetMap contributors · ODbL 1.0
+29,哲生广场与生活区,艺术馆,教学与场馆,113.5158485,22.4475191,面内代表点,艺术馆,保留地图原名，与兰溪湖旁萧友梅艺术馆分列。,https://www.openstreetmap.org/way/630760450,© OpenStreetMap contributors · ODbL 1.0
+30,哲生广场与生活区,高三理科,教学与场馆,113.5148446,22.4475118,面内代表点,高三理科,保留地图原称，当前教学用途可能已有变化。,https://www.openstreetmap.org/way/630760451,© OpenStreetMap contributors · ODbL 1.0
+31,哲生广场与生活区,心境湖,水域,113.5148941,22.4490387,面内代表点,心境湖,,https://www.openstreetmap.org/way/1178251462,© OpenStreetMap contributors · ODbL 1.0
+32,哲生广场与生活区,学生第一餐厅,生活设施,113.5161484,22.4482026,面内代表点,学生第一餐厅,,https://www.openstreetmap.org/way/630760481,© OpenStreetMap contributors · ODbL 1.0
+33,哲生广场与生活区,学生第二餐厅,生活设施,113.5163378,22.4480234,面内代表点,学生第二餐厅,,https://www.openstreetmap.org/way/630760480,© OpenStreetMap contributors · ODbL 1.0
+34,哲生广场与生活区,一号食堂,生活设施,113.5157692,22.4485037,面内代表点,一号食堂,,https://www.openstreetmap.org/way/630760479,© OpenStreetMap contributors · ODbL 1.0
+35,哲生广场与生活区,女生宿舍一区,生活设施,113.5147874,22.4482411,面内代表点,女生宿舍一区,,https://www.openstreetmap.org/way/630760452,© OpenStreetMap contributors · ODbL 1.0
+36,哲生广场与生活区,女生宿舍二区,生活设施,113.5142569,22.4482451,面内代表点,女生宿舍二区,,https://www.openstreetmap.org/way/630760454,© OpenStreetMap contributors · ODbL 1.0
+37,哲生广场与生活区,女生宿舍三区,生活设施,113.5138738,22.4485639,面内代表点,女生宿舍三区,,https://www.openstreetmap.org/way/630760455,© OpenStreetMap contributors · ODbL 1.0
+38,哲生广场与生活区,男生宿舍一区,生活设施,113.5167290,22.4479209,面内代表点,男生宿舍一区,,https://www.openstreetmap.org/way/630760483,© OpenStreetMap contributors · ODbL 1.0
+39,哲生广场与生活区,男生宿舍二区,生活设施,113.5151172,22.4486099,面内代表点,男生宿舍二区,,https://www.openstreetmap.org/way/630760478,© OpenStreetMap contributors · ODbL 1.0
+40,哲生广场与生活区,职工宿舍,生活设施,113.5116187,22.4492641,面内代表点,职工宿舍,仅标注名称表中有独立轮廓的楼栋。,https://www.openstreetmap.org/way/630760516,© OpenStreetMap contributors · ODbL 1.0
+41,校道,中山纪念中学校道,校道,113.5197825,22.4468674,最长连续段中点,中山纪念中学校道,仅保留地图校园范围内的部分。,https://www.openstreetmap.org/way/363194745,© OpenStreetMap contributors · ODbL 1.0
+42,校道,中山路,校道,113.5179258,22.4469859,最长连续段中点,中山路,,https://www.openstreetmap.org/way/628947532,© OpenStreetMap contributors · ODbL 1.0
+43,校道,兰溪路,校道,113.5200787,22.4450083,最长连续段中点,兰溪路,仅保留地图校园范围内的部分。,https://www.openstreetmap.org/way/628947533 | https://www.openstreetmap.org/way/628947523,© OpenStreetMap contributors · ODbL 1.0
+44,校道,庆龄路,校道,113.5173412,22.4459576,最长连续段中点,庆龄路,,https://www.openstreetmap.org/way/628947534,© OpenStreetMap contributors · ODbL 1.0
+45,校道,哲生路,校道,113.5145976,22.4488000,最长连续段中点,哲生路,,https://www.openstreetmap.org/way/628947521,© OpenStreetMap contributors · ODbL 1.0
+46,校道,寿屏路,校道,113.5160693,22.4470993,最长连续段中点,寿屏路,,https://www.openstreetmap.org/way/628947537,© OpenStreetMap contributors · ODbL 1.0
+47,校道,云顶路,校道,113.5130609,22.4478729,最长连续段中点,云顶路,,https://www.openstreetmap.org/way/628947538,© OpenStreetMap contributors · ODbL 1.0
+48,校道,皓东路,校道,113.5157809,22.4476463,最长连续段中点,皓东路,,https://www.openstreetmap.org/way/1178251466,© OpenStreetMap contributors · ODbL 1.0
+49,校道,鹤龄路,校道,113.5174857,22.4464672,最长连续段中点,鹤龄路,,https://www.openstreetmap.org/way/1315522579,© OpenStreetMap contributors · ODbL 1.0
+50,校道,慕贞路,校道,113.5168665,22.4453665,最长连续段中点,慕贞路,,https://www.openstreetmap.org/way/1315522581 | https://www.openstreetmap.org/way/1312371942 | https://www.openstreetmap.org/way/1312371951 | https://www.openstreetmap.org/way/1312371953,© OpenStreetMap contributors · ODbL 1.0
+51,校道,半山路,校道,113.5135336,22.4484656,最长连续段中点,半山路,,https://www.openstreetmap.org/way/1315522576,© OpenStreetMap contributors · ODbL 1.0
