@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>翠亨校本部 · 建筑索引</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ee;color:#142f2e;font:16px/1.65 "Microsoft YaHei",sans-serif}main{width:min(1290px,92vw);margin:44px auto 54px}small{font-size:13px;letter-spacing:.22em;color:#896337}h1{font:600 clamp(30px,4vw,54px)/1.25 "STKaiti","KaiTi",serif;margin:8px 0}p{color:#526761;margin:12px 0}h2{display:flex;align-items:center;gap:1em;font:500 23px/1.4 "Microsoft YaHei",sans-serif;margin:38px 0 17px}h2:after{content:"";flex:1;border-top:1px solid #c7c5bb}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:22px 20px}a{color:inherit;text-decoration:none;display:block}img{display:block;width:100%;aspect-ratio:1.465;object-fit:contain;background:#d1d3d1;border-radius:4px}a:hover img{outline:3px solid #757e56;outline-offset:2px}a span{display:flex;justify-content:space-between;margin-top:9px;align-items:center}em{font:14px "Microsoft YaHei",sans-serif;color:#77562c}footer{border-top:1px solid #c7c5bb;margin-top:36px;padding-top:14px;font-size:14px;color:#63736b}
+</style>
+<main><small>广东中山　/　翠亨校本部</small><h1>中山纪念中学</h1>
+<p>点图片查看原图。要在 Blender 里看同一个角度，先选对应场景，再在底部时间轴输入帧号。用数字小键盘 0 进入或退出相机视图。</p>
+<h2>01　旧址中轴</h2><section id="old"></section>
+<h2>02　全校沙盘</h2><section id="full"></section>
+<footer>微缩建筑模型 · 尺寸、高差、屋面和立面装饰按公开照片估算，未建室内。</footer></main>
+<script>
+const sets=[['旧址建筑群','中山广场','三座牌坊','门廊彩绘','双层柱廊','逸仙堂','三层台地'],['全校鸟瞰','艺术馆与十字桥','滨湖学堂','天象馆','运动场看台','北区楼群','水岸栈桥','校园总平面']];
+sets.forEach((names,i)=>names.forEach((name,k)=>{
+const f=k*30||1, pic=(i+1)+'-'+String(f).padStart(3,'0')+' '+name+'.png';
+const a=document.createElement('a');a.href=pic;a.target='_blank';a.rel='noopener';const im=new Image();im.src=pic;im.alt=name;im.loading='lazy';a.append(im);
+const text=document.createElement('span'),hint=document.createElement('em');text.textContent=name;hint.textContent='第 '+f+' 帧';text.append(hint);a.append(text);document.getElementById(i?'full':'old').append(a);
+}));
+</script></html>

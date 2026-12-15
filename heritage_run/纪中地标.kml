@@ -1,0 +1,1897 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>中山纪念中学 · 翠亨校本部</name>
+    <open>1</open>
+    <description>公开地图中的校园建筑、湖岸和校道。地名、校园边界及用途可能滞后，位置为地图估算。未核实坐标的两块石碑未标点。&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+    <LookAt>
+      <longitude>113.51665670546957</longitude>
+      <latitude>22.447305494173882</latitude>
+      <altitude>0</altitude>
+      <heading>0</heading>
+      <tilt>0</tilt>
+      <range>1720</range>
+      <altitudeMode>clampToGround</altitudeMode>
+    </LookAt>
+    <Style id="zone0">
+      <IconStyle>
+        <color>ffFFFFFF</color>
+        <scale>0.0</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>ffE6F8FF</color>
+        <scale>0.0</scale>
+      </LabelStyle>
+      <LineStyle>
+        <color>ffFFFFFF</color>
+        <width>2.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>00FFFFFF</color>
+        <fill>0</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="zone1">
+      <IconStyle>
+        <color>ff66BBE6</color>
+        <scale>0.0</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>ffE6F8FF</color>
+        <scale>0.0</scale>
+      </LabelStyle>
+      <LineStyle>
+        <color>ff66BBE6</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>0066BBE6</color>
+        <fill>0</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="zone2">
+      <IconStyle>
+        <color>ff41CAFF</color>
+        <scale>0.39</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>ffE6F8FF</color>
+        <scale>1</scale>
+      </LabelStyle>
+      <LineStyle>
+        <color>ff41CAFF</color>
+        <width>4.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>0041CAFF</color>
+        <fill>0</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="zone3">
+      <IconStyle>
+        <color>ff5180F9</color>
+        <scale>0.3666</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>ffE6F8FF</color>
+        <scale>0.94</scale>
+      </LabelStyle>
+      <LineStyle>
+        <color>ff5180F9</color>
+        <width>2.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>965180F9</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="zone4">
+      <IconStyle>
+        <color>ffC2D453</color>
+        <scale>0.3315</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>ffE6F8FF</color>
+        <scale>0.85</scale>
+      </LabelStyle>
+      <LineStyle>
+        <color>ffC2D453</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>8eC2D453</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="zone5">
+      <IconStyle>
+        <color>ff80CEF6</color>
+        <scale>0.3432</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>ffE6F8FF</color>
+        <scale>0.88</scale>
+      </LabelStyle>
+      <LineStyle>
+        <color>ff80CEF6</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>6480CEF6</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="zone6">
+      <IconStyle>
+        <color>ffFFBB59</color>
+        <scale>0.3666</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>ffE6F8FF</color>
+        <scale>0.94</scale>
+      </LabelStyle>
+      <LineStyle>
+        <color>ffFFBB59</color>
+        <width>2.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>7bFFBB59</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="zone7">
+      <IconStyle>
+        <color>ff70CA91</color>
+        <scale>0.33540000000000003</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>ffE6F8FF</color>
+        <scale>0.86</scale>
+      </LabelStyle>
+      <LineStyle>
+        <color>ff70CA91</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4e70CA91</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="zone8">
+      <IconStyle>
+        <color>ffF6AEC8</color>
+        <scale>0.2964</scale>
+      </IconStyle>
+      <LabelStyle>
+        <color>ffE6F8FF</color>
+        <scale>0.76</scale>
+      </LabelStyle>
+      <LineStyle>
+        <color>ffF6AEC8</color>
+        <width>1.6</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>74F6AEC8</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Folder>
+      <name>校园范围</name>
+      <open>0</open>
+      <Placemark id="poi1">
+        <name>中山纪念中学</name>
+        <description>&lt;b&gt;校园范围 · 边界&lt;/b&gt;&lt;br/&gt;面内代表点　113.5166567° E，22.4473055° N&lt;br/&gt;按地图学校范围显示，边界未实测。&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/628857219"&gt;way/628857219&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone0</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>校园范围</value>
+          </Data>
+          <Data name="类别">
+            <value>边界</value>
+          </Data>
+          <Data name="地图原名">
+            <value>中山纪念中学</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/628857219</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>113.52138430,22.44401050,0 113.52174840,22.44436810,0 113.52188880,22.44424890,0 113.52205950,22.44442420,0 113.52200260,22.44446980,0 113.52230000,22.44477520,0 113.52022030,22.44640730,0 113.51982310,22.44763590,0 113.51976020,22.44773970,0 113.51946110,22.44811240,0 113.51936250,22.44837880,0 113.51916130,22.44872650,0 113.51899950,22.44950040,0 113.51863640,22.44990910,0 113.51808260,22.45014650,0 113.51757620,22.45027950,0 113.51711590,22.44979140,0 113.51679060,22.44959500,0 113.51645150,22.44949430,0 113.51609930,22.44946070,0 113.51572600,22.44953920,0 113.51580310,22.45013090,0 113.51503150,22.45044490,0 113.51501870,22.45000350,0 113.51461880,22.45014630,0 113.51419440,22.45025420,0 113.51398280,22.45027620,0 113.51377090,22.45045720,0 113.51355550,22.45071970,0 113.51335070,22.45113930,0 113.51334780,22.45074990,0 113.51370390,22.45020770,0 113.51341490,22.44976630,0 113.51327200,22.44969400,0 113.51308400,22.44984300,0 113.51229950,22.44991620,0 113.51221040,22.45050150,0 113.51205530,22.45029510,0 113.51210380,22.45048550,0 113.51200140,22.45038020,0 113.51126370,22.45040270,0 113.51080340,22.45025640,0 113.51037980,22.45029900,0 113.51016210,22.45030890,0 113.50990130,22.45050070,0 113.50983230,22.45044300,0 113.51011420,22.45013330,0 113.51031440,22.45004170,0 113.51042350,22.44992160,0 113.51062990,22.44984330,0 113.51088460,22.44983540,0 113.51099820,22.44954380,0 113.51101220,22.44949200,0 113.51107550,22.44942590,0 113.51113440,22.44931670,0 113.51119170,22.44920970,0 113.51160360,22.44875140,0 113.51194160,22.44862880,0 113.51208170,22.44854240,0 113.51215640,22.44848200,0 113.51220310,22.44840430,0 113.51223580,22.44832660,0 113.51227310,22.44821440,0 113.51232920,22.44806770,0 113.51242720,22.44790370,0 113.51252530,22.44775260,0 113.51262810,22.44761880,0 113.51274950,22.44753250,0 113.51286620,22.44744610,0 113.51300630,22.44739000,0 113.51311840,22.44735120,0 113.51320710,22.44730370,0 113.51330050,22.44720010,0 113.51357140,22.44679010,0 113.51365550,22.44668650,0 113.51374430,22.44661740,0 113.51390450,22.44650250,0 113.51402590,22.44638890,0 113.51414110,22.44624620,0 113.51426260,22.44605630,0 113.51440270,22.44580600,0 113.51448670,22.44578010,0 113.51462680,22.44588800,0 113.51481360,22.44599590,0 113.51498810,22.44607350,0 113.51516410,22.44612540,0 113.51532730,22.44614270,0 113.51546740,22.44614270,0 113.51560280,22.44613830,0 113.51577100,22.44610810,0 113.51594370,22.44604340,0 113.51609320,22.44596570,0 113.51625200,22.44585780,0 113.51678430,22.44539160,0 113.51712060,22.44479600,0 113.51714860,22.44468380,0 113.51716730,22.44459750,0 113.51717850,22.44452550,0 113.51718070,22.44445620,0 113.51715340,22.44415110,0 113.51712320,22.44401470,0 113.51708380,22.44390670,0 113.51700880,22.44374600,0 113.51688710,22.44354430,0 113.51670500,22.44335010,0 113.51693850,22.44344070,0 113.51716550,22.44349140,0 113.51723730,22.44345360,0 113.51735410,22.44340190,0 113.51747550,22.44337160,0 113.51760630,22.44336300,0 113.51776040,22.44337160,0 113.51797520,22.44339750,0 113.51815730,22.44341480,0 113.51832540,22.44340190,0 113.51850760,22.44340190,0 113.51865700,22.44342340,0 113.51878310,22.44348390,0 113.51890450,22.44355720,0 113.51902590,22.44366950,0 113.51941360,22.44401910,0 113.51959100,22.44412700,0 113.51976850,22.44420040,0 113.51995530,22.44425650,0 113.52017940,22.44428240,0 113.52033820,22.44426940,0 113.52039080,22.44425080,0 113.52057900,22.44444120,0 113.52065000,22.44446390,0 113.52102000,22.44412270,0 113.52120680,22.44410970,0 113.52128620,22.44408810,0 113.52138430,22.44401050,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>纪念建筑与中山广场</name>
+      <open>0</open>
+      <Placemark id="poi2">
+        <name>中山广场</name>
+        <description>&lt;b&gt;纪念建筑与中山广场 · 广场&lt;/b&gt;&lt;br/&gt;面内代表点　113.5193577° E，22.4472204° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/628947540"&gt;way/628947540&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone5</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>纪念建筑与中山广场</value>
+          </Data>
+          <Data name="类别">
+            <value>广场</value>
+          </Data>
+          <Data name="地图原名">
+            <value>中山广场</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/628947540</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51935775,22.44722038,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51910200,22.44720620,0 113.51927460,22.44706600,0 113.51937550,22.44698410,0 113.51949080,22.44710540,0 113.51961350,22.44723460,0 113.51946480,22.44735530,0 113.51934000,22.44745670,0 113.51910200,22.44720620,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi3">
+        <name>逸仙堂</name>
+        <description>&lt;b&gt;纪念建筑与中山广场 · 纪念建筑&lt;/b&gt;&lt;br/&gt;面内代表点　113.5185825° E，22.4478709° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760489"&gt;way/630760489&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone3</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>纪念建筑与中山广场</value>
+          </Data>
+          <Data name="类别">
+            <value>纪念建筑</value>
+          </Data>
+          <Data name="地图原名">
+            <value>逸仙堂</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760489</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51858255,22.44787090,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51841430,22.44783540,0 113.51856840,22.44771190,0 113.51875080,22.44790640,0 113.51859670,22.44802990,0 113.51841430,22.44783540,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi4">
+        <name>皓东堂</name>
+        <description>&lt;b&gt;纪念建筑与中山广场 · 纪念建筑&lt;/b&gt;&lt;br/&gt;面内代表点　113.5189417° E，22.4471711° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/1240443282"&gt;way/1240443282&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone3</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>纪念建筑与中山广场</value>
+          </Data>
+          <Data name="类别">
+            <value>纪念建筑</value>
+          </Data>
+          <Data name="地图原名">
+            <value>皓东堂</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/1240443282</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51894165,22.44717106,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51892170,22.44702990,0 113.51908370,22.44721710,0 113.51896800,22.44731110,0 113.51879720,22.44713040,0 113.51892170,22.44702990,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi5">
+        <name>寿屏堂</name>
+        <description>&lt;b&gt;纪念建筑与中山广场 · 纪念建筑&lt;/b&gt;&lt;br/&gt;面内代表点　113.5193650° E，22.4476155° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760485"&gt;way/630760485&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone3</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>纪念建筑与中山广场</value>
+          </Data>
+          <Data name="类别">
+            <value>纪念建筑</value>
+          </Data>
+          <Data name="地图原名">
+            <value>寿屏堂</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760485</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51936497,22.44761551,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51951880,22.44766200,0 113.51939710,22.44776030,0 113.51921230,22.44756460,0 113.51932870,22.44747180,0 113.51951880,22.44766200,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi6">
+        <name>鹤龄堂</name>
+        <description>&lt;b&gt;纪念建筑与中山广场 · 纪念建筑&lt;/b&gt;&lt;br/&gt;面内代表点　113.5186748° E，22.4474092° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760488"&gt;way/630760488&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone3</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>纪念建筑与中山广场</value>
+          </Data>
+          <Data name="类别">
+            <value>纪念建筑</value>
+          </Data>
+          <Data name="地图原名">
+            <value>鹤龄堂</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760488</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51867475,22.44740925,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51854890,22.44737760,0 113.51865650,22.44728990,0 113.51880060,22.44744090,0 113.51869300,22.44752860,0 113.51854890,22.44737760,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi7">
+        <name>哲生堂</name>
+        <description>&lt;b&gt;纪念建筑与中山广场 · 纪念建筑&lt;/b&gt;&lt;br/&gt;面内代表点　113.5190968° E，22.4478560° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760486"&gt;way/630760486&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone3</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>纪念建筑与中山广场</value>
+          </Data>
+          <Data name="类别">
+            <value>纪念建筑</value>
+          </Data>
+          <Data name="地图原名">
+            <value>哲生堂</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760486</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51909678,22.44785596,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51895790,22.44780890,0 113.51906510,22.44772240,0 113.51923570,22.44790300,0 113.51912840,22.44798950,0 113.51895790,22.44780890,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi8">
+        <name>慕贞堂</name>
+        <description>&lt;b&gt;纪念建筑与中山广场 · 纪念建筑&lt;/b&gt;&lt;br/&gt;面内代表点　113.5181078° E，22.4473330° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760494"&gt;way/630760494&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone3</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>纪念建筑与中山广场</value>
+          </Data>
+          <Data name="类别">
+            <value>纪念建筑</value>
+          </Data>
+          <Data name="地图原名">
+            <value>慕贞堂</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760494</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51810779,22.44733300,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51798890,22.44739550,0 113.51803410,22.44735890,0 113.51798200,22.44730410,0 113.51810890,22.44720120,0 113.51824930,22.44734910,0 113.51812470,22.44745030,0 113.51807760,22.44740070,0 113.51803030,22.44743910,0 113.51798890,22.44739550,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>寿屏公园与山顶</name>
+      <open>0</open>
+      <Placemark id="poi9">
+        <name>寿屏公园</name>
+        <description>&lt;b&gt;寿屏公园与山顶 · 园林&lt;/b&gt;&lt;br/&gt;面内代表点　113.5171930° E，22.4486021° N&lt;br/&gt;仅保留地图校园范围内的部分。&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/1179675838"&gt;way/1179675838&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone7</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>寿屏公园与山顶</value>
+          </Data>
+          <Data name="类别">
+            <value>园林</value>
+          </Data>
+          <Data name="地图原名">
+            <value>寿屏公园</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/1179675838</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51719302,22.44860213,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51741320,22.44953950,0 113.51715971,22.44983786,0 113.51711590,22.44979140,0 113.51679060,22.44959500,0 113.51645150,22.44949430,0 113.51609930,22.44946070,0 113.51572600,22.44953920,0 113.51580310,22.45013090,0 113.51570662,22.45017016,0 113.51565200,22.44949470,0 113.51555090,22.44891840,0 113.51660460,22.44803480,0 113.51740720,22.44747710,0 113.51788530,22.44729740,0 113.51875920,22.44812210,0 113.51872070,22.44850990,0 113.51828320,22.44895330,0 113.51809620,22.44901340,0 113.51790110,22.44889170,0 113.51741320,22.44953950,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51751290,22.45010980,0 113.51747432,22.45017147,0 113.51726506,22.44994957,0 113.51751290,22.45010980,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi10">
+        <name>文昌阁</name>
+        <description>&lt;b&gt;寿屏公园与山顶 · 纪念建筑&lt;/b&gt;&lt;br/&gt;面内代表点　113.5178605° E，22.4481316° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760496"&gt;way/630760496&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone3</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>寿屏公园与山顶</value>
+          </Data>
+          <Data name="类别">
+            <value>纪念建筑</value>
+          </Data>
+          <Data name="地图原名">
+            <value>文昌阁</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760496</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51786045,22.44813160,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51777140,22.44813970,0 113.51784280,22.44805050,0 113.51794950,22.44812350,0 113.51787810,22.44821270,0 113.51777140,22.44813970,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>逸仙湖与庆龄广场</name>
+      <open>0</open>
+      <Placemark id="poi11">
+        <name>逸仙湖</name>
+        <description>&lt;b&gt;逸仙湖与庆龄广场 · 水域&lt;/b&gt;&lt;br/&gt;面内代表点　113.5166046° E，22.4468987° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760445"&gt;way/630760445&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone6</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>逸仙湖与庆龄广场</value>
+          </Data>
+          <Data name="类别">
+            <value>水域</value>
+          </Data>
+          <Data name="地图原名">
+            <value>逸仙湖</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760445</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51660461,22.44689868,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51616640,22.44702080,0 113.51617970,22.44699650,0 113.51617470,22.44697340,0 113.51615470,22.44695020,0 113.51624600,22.44688430,0 113.51640500,22.44676980,0 113.51653380,22.44667730,0 113.51678780,22.44647380,0 113.51680910,22.44647720,0 113.51688420,22.44652000,0 113.51691670,22.44653970,0 113.51693430,22.44655820,0 113.51695680,22.44657090,0 113.51698560,22.44657790,0 113.51701810,22.44656630,0 113.51703190,22.44654320,0 113.51704560,22.44651540,0 113.51711190,22.44654780,0 113.51704310,22.44665650,0 113.51703440,22.44667960,0 113.51703440,22.44669700,0 113.51704830,22.44671930,0 113.51703880,22.44673860,0 113.51700470,22.44677540,0 113.51697060,22.44680350,0 113.51694400,22.44683850,0 113.51691370,22.44687880,0 113.51689130,22.44690420,0 113.51685520,22.44685400,0 113.51678490,22.44689500,0 113.51683680,22.44696590,0 113.51679610,22.44701200,0 113.51676190,22.44705060,0 113.51673730,22.44708740,0 113.51671830,22.44713650,0 113.51670690,22.44718380,0 113.51668800,22.44719790,0 113.51662160,22.44722940,0 113.51654950,22.44726100,0 113.51648310,22.44730130,0 113.51648880,22.44732060,0 113.51645090,22.44733280,0 113.51640920,22.44733810,0 113.51637880,22.44732410,0 113.51634660,22.44729600,0 113.51630290,22.44723290,0 113.51627260,22.44718030,0 113.51621000,22.44710850,0 113.51616640,22.44702080,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi12">
+        <name>小兰溪</name>
+        <description>&lt;b&gt;逸仙湖与庆龄广场 · 水域&lt;/b&gt;&lt;br/&gt;最长连续段中点　113.5167708° E，22.4462416° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/1178248750"&gt;way/1178248750&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone6</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>逸仙湖与庆龄广场</value>
+          </Data>
+          <Data name="类别">
+            <value>水域</value>
+          </Data>
+          <Data name="地图原名">
+            <value>小兰溪</value>
+          </Data>
+          <Data name="定位方式">
+            <value>最长连续段中点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/1178248750</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51677085,22.44624158,0</coordinates>
+          </Point>
+          <LineString>
+            <tessellate>1</tessellate>
+            <coordinates>113.51597550,22.44686510,0 113.51636730,22.44660260,0 113.51663360,22.44639170,0 113.51675770,22.44625110,0 113.51728450,22.44586960,0 113.51746860,22.44592870,0 113.51758640,22.44607460,0</coordinates>
+          </LineString>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi13">
+        <name>庆龄广场</name>
+        <description>&lt;b&gt;逸仙湖与庆龄广场 · 广场&lt;/b&gt;&lt;br/&gt;面内代表点　113.5173001° E，22.4463383° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760517"&gt;way/630760517&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone5</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>逸仙湖与庆龄广场</value>
+          </Data>
+          <Data name="类别">
+            <value>广场</value>
+          </Data>
+          <Data name="地图原名">
+            <value>庆龄广场</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760517</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51730007,22.44633830,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51702110,22.44632710,0 113.51732510,22.44608130,0 113.51757900,22.44634950,0 113.51727510,22.44659530,0 113.51702110,22.44632710,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi14">
+        <name>庆龄堂（体育馆）</name>
+        <description>&lt;b&gt;逸仙湖与庆龄广场 · 教学与场馆&lt;/b&gt;&lt;br/&gt;面内代表点　113.5168068° E，22.4458108° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/628947571"&gt;way/628947571&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone4</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>逸仙湖与庆龄广场</value>
+          </Data>
+          <Data name="类别">
+            <value>教学与场馆</value>
+          </Data>
+          <Data name="地图原名">
+            <value>体育馆（庆龄堂）</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/628947571</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51680675,22.44581080,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51640470,22.44578990,0 113.51683690,22.44543970,0 113.51720880,22.44583170,0 113.51677660,22.44618190,0 113.51640470,22.44578990,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi15">
+        <name>小球馆</name>
+        <description>&lt;b&gt;逸仙湖与庆龄广场 · 教学与场馆&lt;/b&gt;&lt;br/&gt;面内代表点　113.5174764° E，22.4453169° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/628947550"&gt;way/628947550&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone4</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>逸仙湖与庆龄广场</value>
+          </Data>
+          <Data name="类别">
+            <value>教学与场馆</value>
+          </Data>
+          <Data name="地图原名">
+            <value>小球馆</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/628947550</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51747640,22.44531691,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51714330,22.44518410,0 113.51736770,22.44499710,0 113.51778110,22.44542060,0 113.51780960,22.44545020,0 113.51773120,22.44551480,0 113.51758500,22.44563670,0 113.51714330,22.44518410,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi16">
+        <name>图书馆</name>
+        <description>&lt;b&gt;逸仙湖与庆龄广场 · 教学与场馆&lt;/b&gt;&lt;br/&gt;面内代表点　113.5168957° E，22.4471976° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760443"&gt;way/630760443&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone4</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>逸仙湖与庆龄广场</value>
+          </Data>
+          <Data name="类别">
+            <value>教学与场馆</value>
+          </Data>
+          <Data name="地图原名">
+            <value>图书馆</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760443</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51689571,22.44719764,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51658570,22.44742580,0 113.51668330,22.44736710,0 113.51671200,22.44734340,0 113.51673190,22.44732170,0 113.51674800,22.44729570,0 113.51676000,22.44726100,0 113.51676270,22.44723120,0 113.51676210,22.44719590,0 113.51676600,22.44715850,0 113.51677310,22.44712600,0 113.51678820,22.44709310,0 113.51680990,22.44705840,0 113.51683560,22.44702840,0 113.51687270,22.44700040,0 113.51684310,22.44696030,0 113.51679740,22.44689830,0 113.51685390,22.44686410,0 113.51692660,22.44696420,0 113.51698730,22.44692600,0 113.51718240,22.44719330,0 113.51665270,22.44751970,0 113.51658570,22.44742580,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi17">
+        <name>科学馆</name>
+        <description>&lt;b&gt;逸仙湖与庆龄广场 · 教学与场馆&lt;/b&gt;&lt;br/&gt;面内代表点　113.5178774° E，22.4465471° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760441"&gt;way/630760441&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone4</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>逸仙湖与庆龄广场</value>
+          </Data>
+          <Data name="类别">
+            <value>教学与场馆</value>
+          </Data>
+          <Data name="地图原名">
+            <value>科学馆</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760441</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51787738,22.44654706,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51761410,22.44644890,0 113.51778880,22.44631100,0 113.51806030,22.44660480,0 113.51803860,22.44662180,0 113.51809520,22.44668300,0 113.51794340,22.44680290,0 113.51785870,22.44671120,0 113.51790550,22.44667420,0 113.51787350,22.44663950,0 113.51790000,22.44661860,0 113.51775760,22.44646460,0 113.51768310,22.44652350,0 113.51761410,22.44644890,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi18">
+        <name>物理楼</name>
+        <description>&lt;b&gt;逸仙湖与庆龄广场 · 教学与场馆&lt;/b&gt;&lt;br/&gt;面内代表点　113.5172968° E，22.4469907° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760442"&gt;way/630760442&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone4</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>逸仙湖与庆龄广场</value>
+          </Data>
+          <Data name="类别">
+            <value>教学与场馆</value>
+          </Data>
+          <Data name="地图原名">
+            <value>物理楼</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760442</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51729684,22.44699070,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51714800,22.44687460,0 113.51725100,22.44680020,0 113.51731480,22.44687560,0 113.51727680,22.44690310,0 113.51745940,22.44711880,0 113.51737590,22.44717910,0 113.51718260,22.44695060,0 113.51720100,22.44693730,0 113.51714800,22.44687460,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi19">
+        <name>校友楼</name>
+        <description>&lt;b&gt;逸仙湖与庆龄广场 · 教学与场馆&lt;/b&gt;&lt;br/&gt;面内代表点　113.5177762° E，22.4472154° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760492"&gt;way/630760492&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone4</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>逸仙湖与庆龄广场</value>
+          </Data>
+          <Data name="类别">
+            <value>教学与场馆</value>
+          </Data>
+          <Data name="地图原名">
+            <value>校友楼</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760492</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51777619,22.44721536,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51756360,22.44724620,0 113.51786500,22.44709560,0 113.51799310,22.44721520,0 113.51792050,22.44728150,0 113.51783730,22.44720380,0 113.51771420,22.44726530,0 113.51772850,22.44728980,0 113.51762070,22.44734370,0 113.51756360,22.44724620,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi20">
+        <name>校医室</name>
+        <description>&lt;b&gt;逸仙湖与庆龄广场 · 生活设施&lt;/b&gt;&lt;br/&gt;面内代表点　113.5172515° E，22.4474480° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760490"&gt;way/630760490&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone8</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>逸仙湖与庆龄广场</value>
+          </Data>
+          <Data name="类别">
+            <value>生活设施</value>
+          </Data>
+          <Data name="地图原名">
+            <value>校医室</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760490</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51725153,22.44744797,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51707540,22.44746900,0 113.51740480,22.44729340,0 113.51745130,22.44736800,0 113.51728090,22.44745880,0 113.51731590,22.44751490,0 113.51715690,22.44759960,0 113.51707540,22.44746900,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>兰溪湖与运动区</name>
+      <open>0</open>
+      <Placemark id="poi21">
+        <name>兰溪湖</name>
+        <description>&lt;b&gt;兰溪湖与运动区 · 水域&lt;/b&gt;&lt;br/&gt;面内代表点　113.5187091° E，22.4450847° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/628947545"&gt;way/628947545&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone6</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>兰溪湖与运动区</value>
+          </Data>
+          <Data name="类别">
+            <value>水域</value>
+          </Data>
+          <Data name="地图原名">
+            <value>兰溪湖</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/628947545</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51870911,22.44508474,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51800960,22.44502500,0 113.51801700,22.44500520,0 113.51803180,22.44498540,0 113.51806390,22.44495380,0 113.51821010,22.44488370,0 113.51838040,22.44481250,0 113.51845220,22.44479940,0 113.51850180,22.44479820,0 113.51854070,22.44480690,0 113.51858360,22.44482360,0 113.51861380,22.44484720,0 113.51865670,22.44488930,0 113.51868090,22.44490910,0 113.51870080,22.44492140,0 113.51872260,22.44492960,0 113.51874090,22.44493050,0 113.51876400,22.44492770,0 113.51878340,22.44491780,0 113.51881130,22.44489670,0 113.51886120,22.44486950,0 113.51889980,22.44485740,0 113.51893630,22.44485520,0 113.51895950,22.44486700,0 113.51897390,22.44488060,0 113.51900670,22.44490910,0 113.51903620,22.44493080,0 113.51906370,22.44494070,0 113.51909390,22.44494760,0 113.51912740,22.44495250,0 113.51920120,22.44495250,0 113.51921730,22.44494940,0 113.51923000,22.44494260,0 113.51937470,22.44485230,0 113.51940360,22.44483590,0 113.51942500,22.44483050,0 113.51945760,22.44483060,0 113.51949960,22.44483380,0 113.51953840,22.44483320,0 113.51957120,22.44482580,0 113.51959240,22.44481410,0 113.51960890,22.44478470,0 113.51961310,22.44474610,0 113.51961540,22.44471820,0 113.51962440,22.44469520,0 113.51963910,22.44467230,0 113.51966550,22.44464940,0 113.51971860,22.44459710,0 113.51976460,22.44453820,0 113.51978410,22.44449570,0 113.51980360,22.44444340,0 113.51982830,22.44433380,0 113.51989210,22.44433870,0 113.51990980,22.44436160,0 113.51992210,22.44441230,0 113.51992210,22.44445640,0 113.51990270,22.44449410,0 113.51986730,22.44453330,0 113.51981420,22.44457580,0 113.51974160,22.44463800,0 113.51970620,22.44466910,0 113.51967790,22.44471160,0 113.51966380,22.44475080,0 113.51965670,22.44478360,0 113.51965850,22.44480810,0 113.51964610,22.44482610,0 113.51964250,22.44484240,0 113.51941700,22.44499250,0 113.51936300,22.44492170,0 113.51914730,22.44506810,0 113.51912600,22.44509360,0 113.51907370,22.44510560,0 113.51900620,22.44513990,0 113.51892560,22.44520630,0 113.51895390,22.44524260,0 113.51892120,22.44527680,0 113.51894730,22.44530700,0 113.51892560,22.44534530,0 113.51891680,22.44539360,0 113.51891470,22.44544800,0 113.51893430,22.44549230,0 113.51898220,22.44552450,0 113.51905190,22.44554460,0 113.51905190,22.44562110,0 113.51888200,22.44559900,0 113.51881660,22.44558490,0 113.51877740,22.44556470,0 113.51869240,22.44548820,0 113.51867940,22.44546610,0 113.51853740,22.44530520,0 113.51849310,22.44526740,0 113.51846960,22.44525870,0 113.51843950,22.44525870,0 113.51839790,22.44526740,0 113.51835900,22.44528040,0 113.51831810,22.44528900,0 113.51827630,22.44529090,0 113.51824150,22.44529090,0 113.51821100,22.44530300,0 113.51815780,22.44533300,0 113.51812030,22.44535290,0 113.51808540,22.44535970,0 113.51805880,22.44535330,0 113.51803380,22.44532380,0 113.51800830,22.44529210,0 113.51799530,22.44525870,0 113.51800960,22.44502500,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi22">
+        <name>状元桥</name>
+        <description>&lt;b&gt;兰溪湖与运动区 · 桥梁&lt;/b&gt;&lt;br/&gt;桥面交点　113.5182454° E，22.4451860° N&lt;br/&gt;保留两条相交的桥面中心线。&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/628947558"&gt;way/628947558&lt;/a&gt;、&lt;a href="https://www.openstreetmap.org/way/628947549"&gt;way/628947549&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone2</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>兰溪湖与运动区</value>
+          </Data>
+          <Data name="类别">
+            <value>桥梁</value>
+          </Data>
+          <Data name="地图原名">
+            <value>状元桥</value>
+          </Data>
+          <Data name="定位方式">
+            <value>桥面交点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/628947558 | way/628947549</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51824540,22.44518600,0</coordinates>
+          </Point>
+          <LineString>
+            <tessellate>1</tessellate>
+            <coordinates>113.51803940,22.44535430,0 113.51824540,22.44518600,0 113.51865480,22.44484500,0</coordinates>
+          </LineString>
+          <LineString>
+            <tessellate>1</tessellate>
+            <coordinates>113.51803570,22.44495820,0 113.51824540,22.44518600,0 113.51837820,22.44533050,0</coordinates>
+          </LineString>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi23">
+        <name>萧友梅艺术馆</name>
+        <description>&lt;b&gt;兰溪湖与运动区 · 教学与场馆&lt;/b&gt;&lt;br/&gt;面内代表点　113.5194246° E，22.4451849° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/1179675843"&gt;way/1179675843&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone4</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>兰溪湖与运动区</value>
+          </Data>
+          <Data name="类别">
+            <value>教学与场馆</value>
+          </Data>
+          <Data name="地图原名">
+            <value>蕭友梅艺术館</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/1179675843</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51942465,22.44518487,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51902140,22.44547540,0 113.51897940,22.44542570,0 113.51896150,22.44535810,0 113.51897130,22.44530550,0 113.51899730,22.44525290,0 113.51906560,22.44519730,0 113.51913390,22.44517620,0 113.51925750,22.44511010,0 113.51919500,22.44504320,0 113.51936290,22.44493130,0 113.51941490,22.44500350,0 113.51968320,22.44481710,0 113.51991740,22.44508460,0 113.51962300,22.44531610,0 113.51952870,22.44533410,0 113.51928150,22.44550700,0 113.51921980,22.44545440,0 113.51911080,22.44550400,0 113.51902140,22.44547540,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi24">
+        <name>天象馆</name>
+        <description>&lt;b&gt;兰溪湖与运动区 · 教学与场馆&lt;/b&gt;&lt;br/&gt;面内代表点　113.5191667° E，22.4462786° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/628947543"&gt;way/628947543&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone4</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>兰溪湖与运动区</value>
+          </Data>
+          <Data name="类别">
+            <value>教学与场馆</value>
+          </Data>
+          <Data name="地图原名">
+            <value>天象馆</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/628947543</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51916666,22.44627864,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51915390,22.44609510,0 113.51920900,22.44609890,0 113.51926090,22.44611650,0 113.51930550,22.44614660,0 113.51933940,22.44618690,0 113.51936010,22.44623430,0 113.51936590,22.44628500,0 113.51935630,22.44633530,0 113.51933220,22.44638130,0 113.51929530,22.44641930,0 113.51924850,22.44644650,0 113.51919550,22.44646070,0 113.51914020,22.44646100,0 113.51908700,22.44644720,0 113.51904890,22.44642680,0 113.51901650,22.44639910,0 113.51899150,22.44636560,0 113.51897510,22.44632770,0 113.51896810,22.44628750,0 113.51897090,22.44624690,0 113.51898330,22.44620780,0 113.51900470,22.44617210,0 113.51903400,22.44614170,0 113.51906990,22.44611810,0 113.51911050,22.44610230,0 113.51915390,22.44609510,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi25">
+        <name>书香园</name>
+        <description>&lt;b&gt;兰溪湖与运动区 · 园林&lt;/b&gt;&lt;br/&gt;面内代表点　113.5187002° E，22.4439006° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/1312371944"&gt;way/1312371944&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone7</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>兰溪湖与运动区</value>
+          </Data>
+          <Data name="类别">
+            <value>园林</value>
+          </Data>
+          <Data name="地图原名">
+            <value>书香园</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/1312371944</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51870025,22.44390056,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51863400,22.44424110,0 113.51854640,22.44408280,0 113.51829070,22.44377320,0 113.51854250,22.44364580,0 113.51872530,22.44362680,0 113.51892310,22.44369580,0 113.51907280,22.44388740,0 113.51887810,22.44412740,0 113.51876230,22.44424180,0 113.51863400,22.44424110,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi26">
+        <name>香山书房</name>
+        <description>&lt;b&gt;兰溪湖与运动区 · 教学与场馆&lt;/b&gt;&lt;br/&gt;面内代表点　113.5189398° E，22.4438916° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/1312371956"&gt;way/1312371956&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone4</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>兰溪湖与运动区</value>
+          </Data>
+          <Data name="类别">
+            <value>教学与场馆</value>
+          </Data>
+          <Data name="地图原名">
+            <value>香山书房</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/1312371956</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51893979,22.44389158,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51886810,22.44395350,0 113.51889410,22.44386790,0 113.51892790,22.44387670,0 113.51893930,22.44383930,0 113.51888500,22.44382520,0 113.51889900,22.44377910,0 113.51898900,22.44380250,0 113.51896030,22.44389690,0 113.51901270,22.44391050,0 113.51899000,22.44398520,0 113.51886810,22.44395350,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi27">
+        <name>丹心亭</name>
+        <description>&lt;b&gt;兰溪湖与运动区 · 纪念建筑&lt;/b&gt;&lt;br/&gt;点标记　113.5210138° E，22.4444405° N&lt;br/&gt;仅有点位，未绘制建筑外轮廓。&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/node/12147274245"&gt;node/12147274245&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone3</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>兰溪湖与运动区</value>
+          </Data>
+          <Data name="类别">
+            <value>纪念建筑</value>
+          </Data>
+          <Data name="地图原名">
+            <value>丹心亭</value>
+          </Data>
+          <Data name="定位方式">
+            <value>点标记</value>
+          </Data>
+          <Data name="来源">
+            <value>node/12147274245</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>113.52101380,22.44444050,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>哲生广场与生活区</name>
+      <open>0</open>
+      <Placemark id="poi28">
+        <name>哲生广场</name>
+        <description>&lt;b&gt;哲生广场与生活区 · 广场&lt;/b&gt;&lt;br/&gt;面内代表点　113.5156002° E，22.4479328° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/1179675846"&gt;way/1179675846&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone5</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>哲生广场与生活区</value>
+          </Data>
+          <Data name="类别">
+            <value>广场</value>
+          </Data>
+          <Data name="地图原名">
+            <value>哲生广场</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/1179675846</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51560020,22.44793280,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51527200,22.44809160,0 113.51528800,22.44793810,0 113.51557430,22.44769570,0 113.51550220,22.44746990,0 113.51554430,22.44743480,0 113.51597670,22.44794730,0 113.51558030,22.44827300,0 113.51539010,22.44821930,0 113.51527200,22.44809160,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi29">
+        <name>艺术馆</name>
+        <description>&lt;b&gt;哲生广场与生活区 · 教学与场馆&lt;/b&gt;&lt;br/&gt;面内代表点　113.5158485° E，22.4475191° N&lt;br/&gt;保留地图原名，与兰溪湖旁萧友梅艺术馆分列。&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760450"&gt;way/630760450&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone4</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>哲生广场与生活区</value>
+          </Data>
+          <Data name="类别">
+            <value>教学与场馆</value>
+          </Data>
+          <Data name="地图原名">
+            <value>艺术馆</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760450</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51584852,22.44751910,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51573860,22.44722030,0 113.51577770,22.44726290,0 113.51583100,22.44722110,0 113.51599990,22.44740530,0 113.51588420,22.44749600,0 113.51593810,22.44755470,0 113.51602680,22.44748520,0 113.51610950,22.44755150,0 113.51616080,22.44758780,0 113.51620040,22.44760790,0 113.51624660,22.44763040,0 113.51619780,22.44766850,0 113.51622520,22.44769850,0 113.51609930,22.44779690,0 113.51603330,22.44772470,0 113.51599990,22.44775080,0 113.51590560,22.44764780,0 113.51595440,22.44760970,0 113.51589130,22.44754080,0 113.51584480,22.44757720,0 113.51576500,22.44749000,0 113.51575560,22.44749740,0 113.51565430,22.44738690,0 113.51568020,22.44736660,0 113.51562650,22.44730810,0 113.51573860,22.44722030,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi30">
+        <name>高三理科</name>
+        <description>&lt;b&gt;哲生广场与生活区 · 教学与场馆&lt;/b&gt;&lt;br/&gt;面内代表点　113.5148446° E，22.4475118° N&lt;br/&gt;保留地图原称，当前教学用途可能已有变化。&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760451"&gt;way/630760451&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone4</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>哲生广场与生活区</value>
+          </Data>
+          <Data name="类别">
+            <value>教学与场馆</value>
+          </Data>
+          <Data name="地图原名">
+            <value>高三理科</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760451</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51484461,22.44751180,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51475450,22.44749540,0 113.51483910,22.44742710,0 113.51506070,22.44766140,0 113.51522540,22.44752820,0 113.51499230,22.44728180,0 113.51508710,22.44720520,0 113.51534340,22.44747620,0 113.51532480,22.44749120,0 113.51537730,22.44754660,0 113.51530330,22.44760650,0 113.51537580,22.44768310,0 113.51522070,22.44780850,0 113.51511310,22.44769470,0 113.51501670,22.44777260,0 113.51475450,22.44749540,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi31">
+        <name>心境湖</name>
+        <description>&lt;b&gt;哲生广场与生活区 · 水域&lt;/b&gt;&lt;br/&gt;面内代表点　113.5148941° E，22.4490387° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/1178251462"&gt;way/1178251462&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone6</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>哲生广场与生活区</value>
+          </Data>
+          <Data name="类别">
+            <value>水域</value>
+          </Data>
+          <Data name="地图原名">
+            <value>心境湖</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/1178251462</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51489412,22.44903867,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51467370,22.44915990,0 113.51461160,22.44910040,0 113.51460470,22.44896650,0 113.51463000,22.44883690,0 113.51481110,22.44872030,0 113.51485400,22.44875180,0 113.51485300,22.44880290,0 113.51490820,22.44888790,0 113.51504620,22.44893250,0 113.51520340,22.44898220,0 113.51525760,22.44908290,0 113.51511980,22.44926200,0 113.51484380,22.44926200,0 113.51467370,22.44915990,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi32">
+        <name>学生第一餐厅</name>
+        <description>&lt;b&gt;哲生广场与生活区 · 生活设施&lt;/b&gt;&lt;br/&gt;面内代表点　113.5161484° E，22.4482026° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760481"&gt;way/630760481&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone8</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>哲生广场与生活区</value>
+          </Data>
+          <Data name="类别">
+            <value>生活设施</value>
+          </Data>
+          <Data name="地图原名">
+            <value>学生第一餐厅</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760481</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51614839,22.44820259,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51595310,22.44817510,0 113.51608210,22.44806740,0 113.51612310,22.44811400,0 113.51618740,22.44806560,0 113.51630640,22.44820080,0 113.51634080,22.44817490,0 113.51637140,22.44820910,0 113.51628400,22.44827620,0 113.51626310,22.44825330,0 113.51613700,22.44836180,0 113.51595310,22.44817510,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi33">
+        <name>学生第二餐厅</name>
+        <description>&lt;b&gt;哲生广场与生活区 · 生活设施&lt;/b&gt;&lt;br/&gt;面内代表点　113.5163378° E，22.4480234° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760480"&gt;way/630760480&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone8</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>哲生广场与生活区</value>
+          </Data>
+          <Data name="类别">
+            <value>生活设施</value>
+          </Data>
+          <Data name="地图原名">
+            <value>学生第二餐厅</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760480</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51633777,22.44802341,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51607010,22.44805380,0 113.51624250,22.44792420,0 113.51625560,22.44793910,0 113.51639670,22.44783300,0 113.51657040,22.44803040,0 113.51637620,22.44817630,0 113.51636130,22.44815950,0 113.51634080,22.44817490,0 113.51630640,22.44820080,0 113.51618740,22.44806560,0 113.51612310,22.44811400,0 113.51608210,22.44806740,0 113.51607010,22.44805380,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi34">
+        <name>一号食堂</name>
+        <description>&lt;b&gt;哲生广场与生活区 · 生活设施&lt;/b&gt;&lt;br/&gt;面内代表点　113.5157692° E，22.4485037° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760479"&gt;way/630760479&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone8</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>哲生广场与生活区</value>
+          </Data>
+          <Data name="类别">
+            <value>生活设施</value>
+          </Data>
+          <Data name="地图原名">
+            <value>一号食堂</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760479</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51576923,22.44850366,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51588360,22.44819400,0 113.51590500,22.44821560,0 113.51595310,22.44817510,0 113.51613700,22.44836180,0 113.51615920,22.44838430,0 113.51562200,22.44883660,0 113.51559750,22.44881170,0 113.51557130,22.44883380,0 113.51551290,22.44877450,0 113.51553140,22.44875900,0 113.51546770,22.44869440,0 113.51545290,22.44870680,0 113.51539780,22.44865090,0 113.51543040,22.44862350,0 113.51540450,22.44859730,0 113.51588360,22.44819400,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi35">
+        <name>女生宿舍一区</name>
+        <description>&lt;b&gt;哲生广场与生活区 · 生活设施&lt;/b&gt;&lt;br/&gt;面内代表点　113.5147874° E，22.4482411° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760452"&gt;way/630760452&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone8</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>哲生广场与生活区</value>
+          </Data>
+          <Data name="类别">
+            <value>生活设施</value>
+          </Data>
+          <Data name="地图原名">
+            <value>女生宿舍一区</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760452</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51478738,22.44824105,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51462180,22.44768250,0 113.51509030,22.44817270,0 113.51497600,22.44826610,0 113.51492810,22.44821600,0 113.51424580,22.44877300,0 113.51417510,22.44869890,0 113.51420950,22.44867080,0 113.51418380,22.44864390,0 113.51477910,22.44815800,0 113.51480120,22.44818110,0 113.51482740,22.44815980,0 113.51487550,22.44821010,0 113.51492150,22.44817250,0 113.51452710,22.44775990,0 113.51462180,22.44768250,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi36">
+        <name>女生宿舍二区</name>
+        <description>&lt;b&gt;哲生广场与生活区 · 生活设施&lt;/b&gt;&lt;br/&gt;面内代表点　113.5142569° E，22.4482451° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760454"&gt;way/630760454&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone8</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>哲生广场与生活区</value>
+          </Data>
+          <Data name="类别">
+            <value>生活设施</value>
+          </Data>
+          <Data name="地图原名">
+            <value>女生宿舍二区</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760454</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51425691,22.44824515,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51388260,22.44825840,0 113.51396620,22.44818940,0 113.51413260,22.44836160,0 113.51422590,22.44828460,0 113.51405720,22.44811010,0 113.51415020,22.44803330,0 113.51434210,22.44823190,0 113.51407230,22.44845470,0 113.51388260,22.44825840,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi37">
+        <name>女生宿舍三区</name>
+        <description>&lt;b&gt;哲生广场与生活区 · 生活设施&lt;/b&gt;&lt;br/&gt;面内代表点　113.5138738° E，22.4485639° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760455"&gt;way/630760455&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone8</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>哲生广场与生活区</value>
+          </Data>
+          <Data name="类别">
+            <value>生活设施</value>
+          </Data>
+          <Data name="地图原名">
+            <value>女生宿舍三区</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760455</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51387382,22.44856390,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51349950,22.44857710,0 113.51358310,22.44850810,0 113.51374950,22.44868030,0 113.51384270,22.44860330,0 113.51367410,22.44842880,0 113.51376710,22.44835210,0 113.51395900,22.44855070,0 113.51368920,22.44877340,0 113.51349950,22.44857710,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi38">
+        <name>男生宿舍一区</name>
+        <description>&lt;b&gt;哲生广场与生活区 · 生活设施&lt;/b&gt;&lt;br/&gt;面内代表点　113.5167290° E，22.4479209° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760483"&gt;way/630760483&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone8</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>哲生广场与生活区</value>
+          </Data>
+          <Data name="类别">
+            <value>生活设施</value>
+          </Data>
+          <Data name="地图原名">
+            <value>男生宿舍一区</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760483</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51672901,22.44792090,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51675520,22.44779890,0 113.51679790,22.44786400,0 113.51677130,22.44787900,0 113.51689210,22.44806300,0 113.51710990,22.44794080,0 113.51698880,22.44775640,0 113.51695390,22.44777600,0 113.51690900,22.44770760,0 113.51704530,22.44763110,0 113.51719230,22.44785500,0 113.51711410,22.44789880,0 113.51713400,22.44792900,0 113.51716290,22.44791280,0 113.51722740,22.44801100,0 113.51689360,22.44819820,0 113.51682750,22.44809760,0 113.51686330,22.44807750,0 113.51685030,22.44805770,0 113.51677630,22.44809920,0 113.51662650,22.44787110,0 113.51675520,22.44779890,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi39">
+        <name>男生宿舍二区</name>
+        <description>&lt;b&gt;哲生广场与生活区 · 生活设施&lt;/b&gt;&lt;br/&gt;面内代表点　113.5151172° E，22.4486099° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760478"&gt;way/630760478&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone8</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>哲生广场与生活区</value>
+          </Data>
+          <Data name="类别">
+            <value>生活设施</value>
+          </Data>
+          <Data name="地图原名">
+            <value>男生宿舍二区</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760478</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51511717,22.44860985,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51534350,22.44831130,0 113.51537460,22.44834350,0 113.51540480,22.44831860,0 113.51545830,22.44837390,0 113.51503330,22.44872510,0 113.51512400,22.44881880,0 113.51521060,22.44874730,0 113.51523920,22.44877690,0 113.51521750,22.44879480,0 113.51526470,22.44884360,0 113.51514620,22.44894160,0 113.51507440,22.44886740,0 113.51504300,22.44889340,0 113.51494540,22.44879260,0 113.51498410,22.44876060,0 113.51490450,22.44867840,0 113.51500800,22.44859280,0 113.51504100,22.44862690,0 113.51509230,22.44858440,0 113.51505710,22.44854800,0 113.51534350,22.44831130,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi40">
+        <name>职工宿舍</name>
+        <description>&lt;b&gt;哲生广场与生活区 · 生活设施&lt;/b&gt;&lt;br/&gt;面内代表点　113.5116187° E，22.4492641° N&lt;br/&gt;仅标注名称表中有独立轮廓的楼栋。&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/630760516"&gt;way/630760516&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone8</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>哲生广场与生活区</value>
+          </Data>
+          <Data name="类别">
+            <value>生活设施</value>
+          </Data>
+          <Data name="地图原名">
+            <value>职工宿舍</value>
+          </Data>
+          <Data name="定位方式">
+            <value>面内代表点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/630760516</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Point>
+            <coordinates>113.51161869,22.44926410,0</coordinates>
+          </Point>
+          <Polygon>
+            <tessellate>1</tessellate>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>113.51153520,22.44930760,0 113.51157250,22.44930450,0 113.51156950,22.44927440,0 113.51154290,22.44927660,0 113.51153360,22.44918080,0 113.51168110,22.44916860,0 113.51168440,22.44920330,0 113.51170420,22.44920170,0 113.51170920,22.44925260,0 113.51169470,22.44925380,0 113.51169970,22.44930560,0 113.51179210,22.44929800,0 113.51178710,22.44924570,0 113.51176710,22.44924730,0 113.51176250,22.44920000,0 113.51178430,22.44919820,0 113.51178060,22.44916050,0 113.51192180,22.44914880,0 113.51192910,22.44922390,0 113.51191130,22.44922530,0 113.51191670,22.44928140,0 113.51194900,22.44927880,0 113.51195690,22.44936110,0 113.51177900,22.44937580,0 113.51177530,22.44933770,0 113.51172290,22.44934200,0 113.51172710,22.44938480,0 113.51154410,22.44939990,0 113.51153520,22.44930760,0</coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>校道</name>
+      <open>0</open>
+      <Placemark id="poi41">
+        <name>中山纪念中学校道</name>
+        <description>&lt;b&gt;校道 · 校道&lt;/b&gt;&lt;br/&gt;最长连续段中点　113.5197825° E，22.4468674° N&lt;br/&gt;仅保留地图校园范围内的部分。&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/363194745"&gt;way/363194745&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone1</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>校道</value>
+          </Data>
+          <Data name="类别">
+            <value>校道</value>
+          </Data>
+          <Data name="地图原名">
+            <value>中山纪念中学校道</value>
+          </Data>
+          <Data name="定位方式">
+            <value>最长连续段中点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/363194745</value>
+          </Data>
+        </ExtendedData>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>113.51938980,22.44718780,0 113.51949080,22.44710540,0 113.52017516,22.44654692,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark id="poi42">
+        <name>中山路</name>
+        <description>&lt;b&gt;校道 · 校道&lt;/b&gt;&lt;br/&gt;最长连续段中点　113.5179258° E，22.4469859° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/628947532"&gt;way/628947532&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone1</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>校道</value>
+          </Data>
+          <Data name="类别">
+            <value>校道</value>
+          </Data>
+          <Data name="地图原名">
+            <value>中山路</value>
+          </Data>
+          <Data name="定位方式">
+            <value>最长连续段中点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/628947532</value>
+          </Data>
+        </ExtendedData>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>113.51782580,22.44945670,0 113.51820940,22.44897890,0 113.51824640,22.44893280,0 113.51830950,22.44885880,0 113.51838680,22.44877840,0 113.51846860,22.44870660,0 113.51855440,22.44865010,0 113.51862130,22.44861370,0 113.51881170,22.44852560,0 113.51908130,22.44841600,0 113.51914450,22.44839040,0 113.51920770,22.44836190,0 113.51926310,22.44833200,0 113.51930320,22.44829780,0 113.51932630,22.44825800,0 113.51934320,22.44821520,0 113.51936630,22.44815120,0 113.51939560,22.44808710,0 113.51942640,22.44803730,0 113.51963750,22.44778100,0 113.51966830,22.44773400,0 113.51968210,22.44769410,0 113.51968520,22.44765140,0 113.51967910,22.44761440,0 113.51966060,22.44758020,0 113.51946480,22.44735530,0 113.51938980,22.44718780,0 113.51927460,22.44706600,0 113.51904840,22.44682700,0 113.51827690,22.44687710,0 113.51818570,22.44689200,0 113.51808650,22.44691930,0 113.51792620,22.44698570,0 113.51756610,22.44713500,0 113.51745620,22.44718450,0 113.51648780,22.44772690,0 113.51611310,22.44793670,0 113.51606640,22.44796790,0 113.51601050,22.44800510,0 113.51559680,22.44834720,0 113.51529700,22.44859510,0 113.51528620,22.44862570,0 113.51529280,22.44866230,0 113.51540510,22.44883020,0 113.51547110,22.44894850,0 113.51539680,22.44902530,0 113.51534670,22.44907620,0 113.51529920,22.44913400,0 113.51521280,22.44924800,0 113.51515280,22.44930140,0 113.51508190,22.44934180,0 113.51500330,22.44936750,0 113.51492070,22.44937730,0 113.51483770,22.44937070,0 113.51477390,22.44935390,0 113.51471410,22.44932750,0 113.51466000,22.44929220,0 113.51461310,22.44924890,0 113.51457480,22.44919900,0 113.51454610,22.44914380,0 113.51452790,22.44908490,0 113.51452060,22.44902400,0 113.51452460,22.44896290,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark id="poi43">
+        <name>兰溪路</name>
+        <description>&lt;b&gt;校道 · 校道&lt;/b&gt;&lt;br/&gt;最长连续段中点　113.5200787° E，22.4450083° N&lt;br/&gt;仅保留地图校园范围内的部分。&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/628947533"&gt;way/628947533&lt;/a&gt;、&lt;a href="https://www.openstreetmap.org/way/628947523"&gt;way/628947523&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone1</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>校道</value>
+          </Data>
+          <Data name="类别">
+            <value>校道</value>
+          </Data>
+          <Data name="地图原名">
+            <value>兰溪路</value>
+          </Data>
+          <Data name="定位方式">
+            <value>最长连续段中点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/628947533 | way/628947523</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <LineString>
+            <tessellate>1</tessellate>
+            <coordinates>113.51871800,22.44625270,0 113.51882150,22.44592520,0</coordinates>
+          </LineString>
+          <LineString>
+            <tessellate>1</tessellate>
+            <coordinates>113.51894490,22.44579920,0 113.51907770,22.44574710,0 113.51918780,22.44569390,0 113.51928040,22.44563840,0 113.51940800,22.44555740,0 113.51949810,22.44549270,0 113.52062950,22.44454880,0 113.52112730,22.44414420,0 113.52113983,22.44411436,0</coordinates>
+          </LineString>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="poi44">
+        <name>庆龄路</name>
+        <description>&lt;b&gt;校道 · 校道&lt;/b&gt;&lt;br/&gt;最长连续段中点　113.5173412° E，22.4459576° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/628947534"&gt;way/628947534&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone1</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>校道</value>
+          </Data>
+          <Data name="类别">
+            <value>校道</value>
+          </Data>
+          <Data name="地图原名">
+            <value>庆龄路</value>
+          </Data>
+          <Data name="定位方式">
+            <value>最长连续段中点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/628947534</value>
+          </Data>
+        </ExtendedData>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>113.51904840,22.44682700,0 113.51880790,22.44634920,0 113.51878550,22.44631070,0 113.51876220,22.44628140,0 113.51874140,22.44626420,0 113.51871800,22.44625270,0 113.51867500,22.44624190,0 113.51800790,22.44616680,0 113.51765010,22.44580440,0 113.51759620,22.44574850,0 113.51653120,22.44662150,0 113.51615630,22.44689090,0 113.51606410,22.44695140,0 113.51599520,22.44698810,0 113.51589320,22.44703650,0 113.51582060,22.44707520,0 113.51549550,22.44732470,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark id="poi45">
+        <name>哲生路</name>
+        <description>&lt;b&gt;校道 · 校道&lt;/b&gt;&lt;br/&gt;最长连续段中点　113.5145976° E，22.4488000° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/628947521"&gt;way/628947521&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone1</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>校道</value>
+          </Data>
+          <Data name="类别">
+            <value>校道</value>
+          </Data>
+          <Data name="地图原名">
+            <value>哲生路</value>
+          </Data>
+          <Data name="定位方式">
+            <value>最长连续段中点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/628947521</value>
+          </Data>
+        </ExtendedData>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>113.51549550,22.44732470,0 113.51545580,22.44736360,0 113.51544180,22.44740460,0 113.51544640,22.44745640,0 113.51547210,22.44754110,0 113.51548730,22.44761300,0 113.51548920,22.44765510,0 113.51547970,22.44769010,0 113.51545320,22.44772690,0 113.51508520,22.44802300,0 113.51524910,22.44819040,0 113.51525790,22.44821010,0 113.51525450,22.44823170,0 113.51524160,22.44825050,0 113.51464540,22.44874980,0 113.51460090,22.44879520,0 113.51456530,22.44884680,0 113.51453960,22.44890330,0 113.51452460,22.44896290,0 113.51435960,22.44895840,0 113.51430790,22.44895040,0 113.51426760,22.44893450,0 113.51422740,22.44890530,0 113.51418560,22.44885970,0 113.51326970,22.44961600,0 113.51323000,22.44963980,0 113.51319030,22.44964840,0 113.51314600,22.44964190,0 113.51299190,22.44954050,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark id="poi46">
+        <name>寿屏路</name>
+        <description>&lt;b&gt;校道 · 校道&lt;/b&gt;&lt;br/&gt;最长连续段中点　113.5160693° E，22.4470993° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/628947537"&gt;way/628947537&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone1</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>校道</value>
+          </Data>
+          <Data name="类别">
+            <value>校道</value>
+          </Data>
+          <Data name="地图原名">
+            <value>寿屏路</value>
+          </Data>
+          <Data name="定位方式">
+            <value>最长连续段中点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/628947537</value>
+          </Data>
+        </ExtendedData>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>113.51648780,22.44772690,0 113.51599520,22.44698810,0 113.51566590,22.44649820,0 113.51564600,22.44647520,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark id="poi47">
+        <name>云顶路</name>
+        <description>&lt;b&gt;校道 · 校道&lt;/b&gt;&lt;br/&gt;最长连续段中点　113.5130609° E，22.4478729° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/628947538"&gt;way/628947538&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone1</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>校道</value>
+          </Data>
+          <Data name="类别">
+            <value>校道</value>
+          </Data>
+          <Data name="地图原名">
+            <value>云顶路</value>
+          </Data>
+          <Data name="定位方式">
+            <value>最长连续段中点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/628947538</value>
+          </Data>
+        </ExtendedData>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>113.51564600,22.44647520,0 113.51562860,22.44645500,0 113.51555390,22.44637730,0 113.51546050,22.44628670,0 113.51540440,22.44626080,0 113.51533900,22.44624350,0 113.51525960,22.44623060,0 113.51508220,22.44621110,0 113.51503080,22.44621760,0 113.51498650,22.44622630,0 113.51494680,22.44624570,0 113.51490710,22.44627370,0 113.51472960,22.44641400,0 113.51466660,22.44647010,0 113.51412950,22.44702910,0 113.51407680,22.44708870,0 113.51397310,22.44720600,0 113.51366020,22.44760960,0 113.51360880,22.44764840,0 113.51355280,22.44768730,0 113.51346640,22.44772180,0 113.51336830,22.44775420,0 113.51302740,22.44788580,0 113.51297600,22.44790960,0 113.51292000,22.44794410,0 113.51287560,22.44798290,0 113.51284530,22.44803690,0 113.51282190,22.44810380,0 113.51279390,22.44820520,0 113.51277510,22.44827930,0 113.51274950,22.44835200,0 113.51271220,22.44844040,0 113.51266310,22.44851380,0 113.51256970,22.44860880,0 113.51204060,22.44898780,0 113.51223240,22.44920900,0 113.51224440,22.44921730,0 113.51225740,22.44921910,0 113.51227150,22.44921300,0 113.51303440,22.44865840,0 113.51304520,22.44863780,0 113.51304440,22.44861610,0 113.51303760,22.44859590,0 113.51277510,22.44827930,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark id="poi48">
+        <name>皓东路</name>
+        <description>&lt;b&gt;校道 · 校道&lt;/b&gt;&lt;br/&gt;最长连续段中点　113.5157809° E，22.4476463° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/1178251466"&gt;way/1178251466&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone1</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>校道</value>
+          </Data>
+          <Data name="类别">
+            <value>校道</value>
+          </Data>
+          <Data name="地图原名">
+            <value>皓东路</value>
+          </Data>
+          <Data name="定位方式">
+            <value>最长连续段中点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/1178251466</value>
+          </Data>
+        </ExtendedData>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>113.51606640,22.44796790,0 113.51549550,22.44732470,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark id="poi49">
+        <name>鹤龄路</name>
+        <description>&lt;b&gt;校道 · 校道&lt;/b&gt;&lt;br/&gt;最长连续段中点　113.5174857° E，22.4464672° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/1315522579"&gt;way/1315522579&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone1</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>校道</value>
+          </Data>
+          <Data name="类别">
+            <value>校道</value>
+          </Data>
+          <Data name="地图原名">
+            <value>鹤龄路</value>
+          </Data>
+          <Data name="定位方式">
+            <value>最长连续段中点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/1315522579</value>
+          </Data>
+        </ExtendedData>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>113.51800790,22.44616680,0 113.51793500,22.44615850,0 113.51788960,22.44616020,0 113.51785110,22.44617160,0 113.51782280,22.44618980,0 113.51752900,22.44643200,0 113.51739060,22.44654470,0 113.51699610,22.44686230,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark id="poi50">
+        <name>慕贞路</name>
+        <description>&lt;b&gt;校道 · 校道&lt;/b&gt;&lt;br/&gt;最长连续段中点　113.5168665° E，22.4453665° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/1315522581"&gt;way/1315522581&lt;/a&gt;、&lt;a href="https://www.openstreetmap.org/way/1312371942"&gt;way/1312371942&lt;/a&gt;、&lt;a href="https://www.openstreetmap.org/way/1312371951"&gt;way/1312371951&lt;/a&gt;、&lt;a href="https://www.openstreetmap.org/way/1312371953"&gt;way/1312371953&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone1</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>校道</value>
+          </Data>
+          <Data name="类别">
+            <value>校道</value>
+          </Data>
+          <Data name="地图原名">
+            <value>慕贞路</value>
+          </Data>
+          <Data name="定位方式">
+            <value>最长连续段中点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/1315522581 | way/1312371942 | way/1312371951 | way/1312371953</value>
+          </Data>
+        </ExtendedData>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>113.51418560,22.44885970,0 113.51410670,22.44876980,0 113.51409060,22.44874020,0 113.51408530,22.44871130,0 113.51409280,22.44868410,0 113.51411860,22.44865570,0 113.51420150,22.44858620,0 113.51445270,22.44837590,0 113.51448000,22.44834440,0 113.51449050,22.44830980,0 113.51449340,22.44827090,0 113.51448720,22.44822450,0 113.51444290,22.44810030,0 113.51443130,22.44804410,0 113.51442860,22.44799660,0 113.51443440,22.44791960,0 113.51445450,22.44782130,0 113.51448610,22.44770700,0 113.51455790,22.44750270,0 113.51459610,22.44744240,0 113.51460960,22.44742110,0 113.51465270,22.44736000,0 113.51469650,22.44731540,0 113.51500340,22.44704650,0 113.51502660,22.44701090,0 113.51503220,22.44697010,0 113.51502540,22.44693480,0 113.51501920,22.44691860,0 113.51500920,22.44689250,0 113.51499190,22.44685520,0 113.51498620,22.44681440,0 113.51499580,22.44678060,0 113.51501980,22.44674460,0 113.51520640,22.44658950,0 113.51525640,22.44655760,0 113.51530170,22.44653900,0 113.51534520,22.44652870,0 113.51549790,22.44651510,0 113.51556690,22.44650180,0 113.51564600,22.44647520,0 113.51571110,22.44644330,0 113.51616900,22.44605010,0 113.51621160,22.44600840,0 113.51624160,22.44596220,0 113.51627160,22.44590440,0 113.51630170,22.44585350,0 113.51634420,22.44580260,0 113.51640430,22.44575400,0 113.51699210,22.44526110,0 113.51705810,22.44520180,0 113.51709290,22.44514360,0 113.51712820,22.44507600,0 113.51715470,22.44501250,0 113.51718510,22.44492490,0 113.51720760,22.44484650,0 113.51723050,22.44473660,0 113.51724760,22.44466920,0 113.51726890,22.44461140,0 113.51729570,22.44456000,0 113.51733390,22.44450980,0 113.51738160,22.44445990,0 113.51744720,22.44440560,0 113.51822320,22.44377220,0 113.51826620,22.44373710,0 113.51834130,22.44367920,0 113.51840380,22.44363990,0 113.51847140,22.44360520,0 113.51854400,22.44358210,0 113.51862660,22.44356820,0 113.51869910,22.44356590,0 113.51877420,22.44357750,0 113.51884430,22.44359370,0 113.51890440,22.44362370,0 113.51895940,22.44365840,0 113.51901450,22.44370010,0 113.51920580,22.44387700,0 113.51936480,22.44402390,0 113.51943490,22.44407940,0 113.51953000,22.44413720,0 113.51963510,22.44419040,0 113.51975020,22.44423200,0 113.51987790,22.44427140,0 113.52000550,22.44429450,0 113.52015570,22.44431070,0 113.52026580,22.44431990,0 113.52033920,22.44433070,0 113.52040350,22.44435000,0 113.52045450,22.44437550,0 113.52049710,22.44440790,0 113.52053650,22.44444510,0 113.52062950,22.44454880,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark id="poi51">
+        <name>半山路</name>
+        <description>&lt;b&gt;校道 · 校道&lt;/b&gt;&lt;br/&gt;最长连续段中点　113.5135336° E，22.4484656° N&lt;br/&gt;&lt;br/&gt;原始要素　&lt;a href="https://www.openstreetmap.org/way/1315522576"&gt;way/1315522576&lt;/a&gt;&lt;br/&gt;&lt;a href="https://www.openstreetmap.org/copyright"&gt;© OpenStreetMap contributors · ODbL 1.0&lt;/a&gt;</description>
+        <styleUrl>#zone1</styleUrl>
+        <ExtendedData>
+          <Data name="片区">
+            <value>校道</value>
+          </Data>
+          <Data name="类别">
+            <value>校道</value>
+          </Data>
+          <Data name="地图原名">
+            <value>半山路</value>
+          </Data>
+          <Data name="定位方式">
+            <value>最长连续段中点</value>
+          </Data>
+          <Data name="来源">
+            <value>way/1315522576</value>
+          </Data>
+        </ExtendedData>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>113.51299190,22.44954050,0 113.51297320,22.44951670,0 113.51296620,22.44948440,0 113.51297320,22.44944770,0 113.51299650,22.44941320,0 113.51351960,22.44897720,0 113.51355230,22.44892540,0 113.51357090,22.44885640,0 113.51357090,22.44880670,0 113.51356160,22.44876140,0 113.51349620,22.44866430,0 113.51346120,22.44861040,0 113.51344950,22.44857580,0 113.51345180,22.44854130,0 113.51347410,22.44851310,0 113.51382660,22.44823120,0 113.51419850,22.44793390,0 113.51434510,22.44779580,0 113.51442850,22.44770280,0 113.51449890,22.44760810,0 113.51455790,22.44750270,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

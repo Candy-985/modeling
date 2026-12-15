@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中山纪念中学 · 翠亨校本部 | 光影版</title>
+<style>
+:root{color-scheme:dark;--paper:#f1eadc;--sub:#a2b4b6;--jade:#163b3c;--gold:#edc68c;--border:#2c3e42}
+*{box-sizing:border-box}body{background:#0c181d;color:var(--paper);margin:0;font:15px/1.6 "Microsoft YaHei UI",system-ui,sans-serif}
+body,button{-webkit-font-smoothing:antialiased}main{max-width:1690px;margin:auto;padding:0 clamp(16px,3.1vw,65px)}
+header,.controls,footer,nav,aside,.step,article{display:flex;align-items:center}
+header{justify-content:space-between;gap:20px;min-height:94px;border-bottom:1px solid var(--border)}
+h1,h2{font-family:"FangSong","Songti SC","SimSun",serif;margin:0;font-weight:600;letter-spacing:.095em}
+h1{font-size:clamp(22px,2.1vw,32px)}h1 small{display:inline-block;color:var(--sub);font-size:14px;margin-left:12px;font-weight:400;letter-spacing:.14em}
+nav{flex-wrap:wrap;gap:7px}button,a{font:inherit;color:inherit;cursor:pointer;border:none;background:none;text-decoration:none;transition:.16s}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+nav button{padding:.55em 1em;border-radius:4px;color:var(--sub)}
+nav button[aria-pressed=true],nav button:hover{background:var(--jade);color:var(--paper)}
+nav button span,.tag,.thumb b{font:13px ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums;letter-spacing:.06em;color:var(--gold)}
+nav button span{margin-right:7px}
+article{align-items:stretch;gap:clamp(20px,2.2vw,40px);padding:26px 0 18px}
+section{flex:1;min-width:0}.picture{display:grid;place-items:center;width:100%;background:#081114;border-radius:4px;overflow:hidden;aspect-ratio:12/7;max-height:calc(100vh - 237px);min-height:300px;cursor:zoom-in}
+.picture img{object-fit:contain;width:100%;height:100%;min-width:0;min-height:0;display:block}.controls{margin-top:15px;justify-content:space-between;gap:12px}
+h2{font-size:clamp(21px,1.73vw,29px)}.tag{margin:2px 0 0;display:block}
+.step{gap:9px}.step button,.step a{border:1px solid var(--border);padding:7px 14px;border-radius:4px;display:grid;place-items:center;color:var(--paper)}
+.step button:hover,.step a:hover{background:var(--jade)}
+aside{flex:0 0 clamp(224px,18.5vw,300px);flex-direction:column;gap:7px;align-items:stretch;max-height:calc(100vh - 164px);overflow:auto;scrollbar-color:#546e72 transparent;scrollbar-width:thin}
+.thumb{display:flex;text-align:left;align-items:center;border:1px solid transparent;border-radius:5px;padding:8px 9px;gap:14px}
+.thumb img{width:40%;aspect-ratio:1.7;object-fit:cover;border-radius:2px}
+.thumb span{font-size:14px;white-space:nowrap}.thumb b{display:block;margin:0 0 4px;font-size:11px}
+.thumb:hover{background:#10282a}.thumb[aria-pressed=true]{border-color:#518182;background:var(--jade)}
+footer{color:var(--sub);font-size:13px;gap:14px;justify-content:space-between;flex-wrap:wrap;border-top:1px solid var(--border);padding:16px 0 22px}
+kbd{font:13px Consolas,monospace;border:1px solid #405353;padding:2px 5px;border-radius:3px;color:var(--paper)}footer a{color:var(--gold)}
+dialog{display:none;padding:0;background:#070c10;border:none;max-width:100%;max-height:100%;height:100%;width:100%;cursor:zoom-out}
+dialog[open]{display:grid;place-items:center}dialog img{height:100dvh;width:100%;object-fit:contain}#dismiss{position:fixed;z-index:2;right:24px;top:19px;background:#0008;padding:7px 13px;border-radius:5px}
+@media(max-width:900px){header{flex-direction:column;align-items:start;gap:12px;padding:16px 0}article{flex-direction:column;padding:16px 0}aside{display:grid;grid-template-columns:repeat(auto-fit,minmax(153px,1fr));max-height:none;flex:auto}.thumb{gap:9px;padding:5px}.thumb span{font-size:12px}.picture{min-height:0;max-height:none;aspect-ratio:1.5}.step{gap:4px}.step button,.step a{padding:6px 9px;font-size:13px}nav button{padding:.55em .69em;font-size:13px}h1 small{font-size:12px}h2{font-size:19px}}
+@media(max-width:475px){nav{width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:1px}nav button{font-size:12px;padding:.66em 0}nav button span{font-size:11px;margin-right:4px}h1 small{display:block;margin-left:2px}#original{display:none}.tag{font-size:11px}}
+.picture{padding:0;position:relative}.picture img{position:absolute;inset:0}
+@media(min-width:901px){.picture{max-height:calc(100vh - 150px)}}
+</style></head>
+<body>
+<main>
+<header><h1>中山纪念中学<small>翠亨校本部 ・ 光影版</small></h1><nav aria-label="场景"></nav></header>
+<article>
+<section>
+<button class="picture" aria-label="放大图片"><img id="hero" alt=""></button>
+<div class="controls"><div aria-live="polite"><h2></h2><span class="tag"></span></div>
+<div class="step"><a id="original" target="_blank" rel="noopener">原图 ↗</a><button id="prev" aria-label="上一幅">←</button><button id="next" aria-label="下一幅">→</button></div></div>
+</section>
+<aside aria-label="相机列表"></aside>
+</article>
+<footer><span>在 Blender「布局」中选择右上角的场景，再在时间轴输入帧号。按 <kbd>F12</kbd> 渲染当前机位。</span>
+<span>方向键切换画面　·　建筑外观与暮景照明为示意</span>
+<a href="../中山纪念中学_光影版.blend">Blender 工程 ↗</a></footer>
+</main>
+<dialog><button id="dismiss">关闭 ×</button><img alt=""></dialog>
+<script>
+const scenes = [
+  ['旧址中轴',30,['旧址建筑群','中山广场','飞檐与门额','逸仙堂彩绘','寿屏堂柱廊','逸仙堂正面','三层台地']],
+  ['全校沙盘',240,['全校鸟瞰','十字桥与艺术馆','滨湖学堂','天象馆','运动场与看台','北区楼群','湖畔栈桥','校园总平面','艺术馆清荷倒影']],
+  ['暮色灯影',30,['牌坊初灯','中山广场','入夜中轴','逸仙堂檐下','廊灯与窗影','逸仙堂灯火','暮色全景','宫灯与飞檐']]
+]
+const el=s=>document.querySelector(s),nav=el('nav'),list=el('aside'),hero=el('#hero'),modal=el('dialog');
+const frame=i=>i===0?1:i*30,pad=f=>String(f).padStart(3,'0'),file=(s,i)=>s+'-'+pad(frame(i))+'.png';
+let scene=0,index=0;
+scenes.forEach(([name,first,names],i)=>{
+ const b=document.createElement('button');b.innerHTML='<span>0'+(i+1)+'</span>'+name;
+ b.onclick=()=>show(i+1,first/30);nav.append(b);
+})
+function show(s,i){
+ const [name,first,names]=scenes[s-1];i=(i+names.length)%names.length
+ if(s!==scene){
+   list.replaceChildren();
+   names.forEach((title,j)=>{
+      const b=document.createElement('button');b.className='thumb';
+      b.innerHTML='<img alt="" src="'+file(s,j)+'"><span><b>第 '+pad(frame(j))+' 帧</b>'+title+'</span>';
+      b.onclick=()=>show(s,j);list.append(b)
+   })
+   scene=s;
+ }
+ index=i;hero.src=file(s,i);hero.alt=name+' · '+names[i];
+ el('h2').textContent=names[i];el('.tag').textContent='场景 0'+s+'　/　第 '+pad(frame(i))+' 帧';
+ el('#original').href=hero.src;
+ for(const b of [nav,list])Array.from(b.children).forEach((c,j)=>c.setAttribute('aria-pressed',j===(b===nav?s-1:i)))
+ const row=list.children[i];if(list.scrollHeight>list.clientHeight)list.scrollTop=row.offsetTop-list.firstChild.offsetTop-list.clientHeight/2+row.offsetHeight/2;
+ el('dialog img').src=hero.src;el('dialog img').alt=hero.alt;
+ location.replace('#'+s+'-'+pad(frame(i)))
+}
+el('.picture').onclick=()=>modal.showModal();modal.onclick=()=>modal.close();
+el('#prev').onclick=()=>show(scene,index-1);el('#next').onclick=()=>show(scene,index+1)
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey)return;
+ if(e.key==='ArrowLeft')show(scene,index-1);if(e.key==='ArrowRight')show(scene,index+1)
+})
+const [s,f]=location.hash.slice(1).split('-').map(Number);
+if(scenes[s-1]&&scenes[s-1][2].some((_,i)=>frame(i)===f))show(s,f===1?0:f/30);else show(3,1)
+</script></body></html>

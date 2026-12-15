@@ -1,0 +1,1 @@
+exec((d/'clay.py').read_text(encoding='utf-8-sig'))

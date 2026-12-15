@@ -1,0 +1,48 @@
+const {chromium}=require(process.env.LOCALAPPDATA+'/npm-cache/_npx/dea9475797100b20/node_modules/playwright-core')
+const {pathToFileURL}=require('url')
+const fs=require('fs'),path=require('path'),assert=require('assert')
+const output=path.resolve(__dirname,'../output/playwright')
+fs.mkdirSync(output,{recursive:true})
+;(async()=>{
+ const browser=await chromium.launch({channel:'chrome',headless:true,args:['--mute-audio']})
+ try{
+  const url=pathToFileURL(path.join(__dirname,'建筑导览.html')).href
+  const page=await browser.newPage({viewport:{width:1360,height:830}})
+  const errors=[]
+  page.on('pageerror',err=>errors.push(String(err)))
+  page.setDefaultTimeout(6500)
+  await page.goto(url)
+  const snap=async n=>{const s=await page.locator('body').ariaSnapshot();fs.writeFileSync(path.join(output,'guide-'+n+'.yaml'),s);return s}
+  const tree=await snap('loaded')
+  assert(tree.includes('状元桥')&&tree.includes('校园牌坊')&&tree.includes('81 处'))
+  await page.waitForFunction(()=>document.querySelector('video').readyState>0)
+  const info=await page.locator('video').evaluate(v=>[v.duration,v.videoWidth,v.videoHeight])
+  console.log('Guide film',info)
+  assert.deepStrictEqual(info,[25.1,1920,1080])
+  const source=fs.readFileSync(path.join(__dirname,'建筑导览.html'),'utf8')
+  const rows=JSON.parse(source.match(/const data=(.+);/)[1]);assert.equal(rows.length,81)
+  for(const [n,g,f,x,y] of rows){
+   await page.getByRole('button',{name:new RegExp('^'+n+' ')}).first().click()
+   await page.waitForFunction(([n,f])=>{const v=document.querySelector('video');return v.paused&&!v.seeking&&Math.floor(v.currentTime*30)===f&&document.querySelector('h2').textContent===n&&!document.getElementById('dot').hidden},[n,f])
+   if(n==='状元桥'||n==='校园牌坊')await page.screenshot({path:path.join(output,n+'.jpg'),quality:90})
+  }
+  console.log('Tested',rows.length,'building/landscape seeks.')
+  await page.getByRole('searchbox').fill('状元桥')
+  const filtered=await snap('filtered')
+  assert(filtered.includes('1 处'))
+  await page.getByRole('button',{name:/^状元桥 /}).click()
+  await page.waitForFunction(()=>!document.getElementById('dot').hidden)
+  await page.getByRole('button',{name:/慢放/}).click()
+  await page.getByRole('button',{name:'播放',exact:true}).click()
+  await page.waitForFunction(()=>{const v=document.querySelector('video');return v.currentTime>14.3&&v.playbackRate===.5&&!v.paused&&document.getElementById('dot').hidden})
+  await snap('slow')
+  await page.getByRole('button',{name:'暂停',exact:true}).click()
+  await page.setViewportSize({width:390,height:830})
+  await page.getByRole('button',{name:/^状元桥 /}).click()
+  await page.waitForFunction(()=>!document.getElementById('dot').hidden)
+  await page.screenshot({path:path.join(output,'mobile.jpg'),quality:90})
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
+  assert.deepStrictEqual(errors,[])
+  console.log('Search, playback, 0.5x and mobile layout OK')
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1})

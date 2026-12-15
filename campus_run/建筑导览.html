@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中山纪念中学 · 建筑导览</title>
+<style>
+*{box-sizing:border-box}body{background:#08191e;color:#f7f1de;margin:0;font:15px/1.6 "Microsoft YaHei","PingFang SC",sans-serif}main{margin:auto;width:min(94%,1480px);padding:4vh 0}header,.row,.tools,.nav{display:flex;align-items:center;justify-content:space-between;gap:10px}header{padding-bottom:20px}h1{font:600 clamp(23px,2.4vw,38px)/1.35 STZhongsong,"Songti SC",serif;margin:0;letter-spacing:2px}.gold,small{color:#f4ca85}.gold{letter-spacing:2px;font-size:13px}small{font:13px/1.5 Consolas,monospace}header>span{padding:3px 11px;border:1px solid #717154;color:#f4ca85;border-radius:3px;letter-spacing:2px;white-space:nowrap}.layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(320px,26vw,394px);gap:22px}.stage{position:relative;aspect-ratio:16/9;background:#000d12;border-radius:10px;overflow:hidden;box-shadow:0 8px 30px #0004}video{display:block;width:100%;height:100%}#dot{position:absolute;width:14px;height:14px;border:2px solid #fffbea;background:#f5b650;box-shadow:0 0 0 4px #19252cbb,0 0 0 6px #ffd48999,0 0 18px #fbbb69;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none}.nav{flex-wrap:wrap;min-height:54px;margin-top:10px}.nav .tools{gap:5px}h2{font:600 21px/1.4 STZhongsong,"Songti SC",serif;margin:0}button,input{font:inherit;line-height:1.4;color:inherit;background:#112a30;border:1px solid #30494c;border-radius:6px;padding:8px 12px}button{cursor:pointer}button:hover,button[aria-pressed=true]{border-color:#f5ca83;background:#243a39;color:#ffdf9c}button:focus-visible,input:focus-visible{outline:2px solid #ffd694;outline-offset:1px}#note,footer{font-size:13px;color:#acbfbd;line-height:1.7}aside{padding:17px;background:#10282e;border:1px solid #243f44;border-radius:10px;display:flex;flex-direction:column;gap:13px}input{width:100%;background:#091d22;padding:10px 12px}input::placeholder{color:#93acac}#categories{display:flex;flex-wrap:wrap;gap:5px}#categories button{font-size:13px;padding:5px 8px}#list{height:0;flex:auto;min-height:260px;overflow:auto;scrollbar-width:thin;scrollbar-color:#698483 transparent;padding:2px 6px 2px 2px}#list button{width:100%;background:transparent;border:none;border-radius:4px;padding:10px;text-align:left}#list button+button{border-top:1px solid #234044}#list button:hover,#list button[aria-pressed=true]{background:#204046;color:#ffdf9c}.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px}#alert{color:#ffdb9f}footer{border-top:1px solid #243d42;margin-top:25px;padding-top:14px}.sub{font-size:13px;color:#b4c9c7}.hero{display:flex;flex-direction:column}#play{background:#edc687;color:#11232a}#label{max-width:100%}#stamp{font-variant-numeric:tabular-nums}.row b{font-weight:400}#list .row{gap:5px}@media(max-width:910px){.layout{grid-template-columns:1fr;gap:12px}main{padding:16px 0}header{padding-bottom:12px}aside{padding:13px}#list{min-height:42vh}#note{margin:5px 0 0}.nav{gap:6px}.nav button{font-size:13px;padding:7px 9px}.hero{position:sticky;top:0;z-index:3;background:#08191e;padding:6px 0 10px}h2{font-size:18px}}@media(max-width:470px){header>span{font-size:11px}.gold{font-size:11px}#dot{width:11px;height:11px}#note{display:none}}
+</style></head>
+<body><main>
+<header><div><div class="gold">翠亨校本部 · 全校飞越</div><h1>中山纪念中学</h1></div><span>建筑导览</span></header>
+<div class="layout"><section class="hero">
+<div class="stage"><video id="film" controls playsinline preload="metadata" src="./纪中·全校飞越_1080p.mp4"></video><span id="dot" hidden></span></div>
+<div class="nav"><div aria-live="polite"><h2 id="label">全校飞越</h2><div class="sub" id="stamp">一镜到底　·　25.1 秒</div></div>
+<div class="tools"><button id="play">播放</button><button id="restart">从头看</button><button id="half" aria-pressed="false">0.5× 慢放</button></div></div>
+<p id="note">选择名称可暂停在推荐画面，金色圆点标出大致位置。播放后圆点自动隐藏。</p>
+<div id="alert" hidden role="alert">请将本页与「纪中·全校飞越_1080p.mp4」放在同一文件夹，再刷新页面。</div>
+</section>
+<aside><div class="row"><h2>建筑与景观</h2><span class="sub" id="count"></span></div>
+<input type="search" id="find" placeholder="查找校园牌坊、状元桥…" aria-label="查找建筑与景观">
+<div id="categories"></div><div id="list"></div></aside></div>
+<footer>按推荐画面出现的先后排序。导览依据三维校园模型和相机投影估算，点位包含楼栋、翼廊、场馆和景观。重复楼群的编号仅用于区分模型中的位置。</footer>
+</main>
+<script>
+'use strict';
+const data=[["校园牌坊", "纪念建筑与校门", 154, 49.948, 35.889], ["哲生堂", "纪念建筑与校门", 166, 80.884, 35.397], ["鹤龄堂", "纪念建筑与校门", 169, 13.814, 37.059], ["逸仙堂", "纪念建筑与校门", 185, 50.051, 45.528], ["东区浅色建筑组 01", "教学与文化", 229, 58.837, 35.525], ["东区浅色建筑组 02", "教学与文化", 229, 68.149, 41.124], ["山顶亭", "水岸与园林", 231, 51.257, 46.11], ["东区浅色建筑组 03", "教学与文化", 239, 76.258, 45.326], ["生活区楼栋 01", "生活区", 254, 43.115, 60.787], ["生活区楼栋 02", "生活区", 255, 50.142, 49.447], ["生活区楼栋 03", "生活区", 255, 54.153, 40.56], ["膳堂与综合楼 01", "生活区", 257, 31.423, 51.801], ["膳堂与综合楼 02", "生活区", 260, 40.353, 47.902], ["西北区宿舍侧翼 01", "生活区", 262, 28.727, 46.165], ["西北区学生公寓 02", "生活区", 267, 30.209, 43.909], ["西北区宿舍侧翼 02", "生活区", 268, 34.967, 47.314], ["心镜湖", "水岸与园林", 269, 67.166, 47.79], ["北区临湖公寓", "生活区", 271, 52.618, 52.331], ["西北区学生公寓 03", "生活区", 276, 36.33, 46.135], ["西北区宿舍侧翼 03", "生活区", 279, 39.388, 54.959], ["北山教工宿舍 03", "生活区", 289, 79.111, 54.821], ["西北区宿舍侧翼 04", "生活区", 290, 41.989, 65.99], ["北区公寓 05", "生活区", 290, 45.419, 28.727], ["北山教工宿舍 02", "生活区", 291, 72.373, 50.455], ["西北区学生公寓 04", "生活区", 292, 33.79, 60.075], ["西北区宿舍侧翼 05", "生活区", 292, 54.683, 61.192], ["北山教工宿舍 01", "生活区", 293, 67.122, 46.403], ["西北区学生公寓 05", "生活区", 295, 46.251, 56.587], ["北区公寓 04", "生活区", 300, 43.441, 28.378], ["北区网球场", "体育与场馆", 313, 38.756, 64.111], ["北区公寓 03", "生活区", 316, 50.675, 36.747], ["北区公寓 02", "生活区", 317, 43.658, 37.734], ["北区公寓 01", "生活区", 326, 53.114, 38.918], ["北园休憩亭", "水岸与园林", 331, 42.535, 51.792], ["北区篮球场", "体育与场馆", 336, 68.776, 54.337], ["西北区学生公寓 01", "生活区", 340, 37.285, 63.655], ["十泳道游泳池", "体育与场馆", 348, 53.246, 56.995], ["逸仙湖东翼", "教学与文化", 355, 27.401, 57.958], ["逸仙湖", "水岸与园林", 357, 38.239, 65.824], ["湖畔连楼", "教学与文化", 358, 32.475, 58.557], ["湖东教学楼", "教学与文化", 359, 33.483, 54.3], ["湾岸湖亭", "水岸与园林", 359, 46.697, 65.519], ["科学馆", "教学与文化", 361, 39.788, 44.635], ["校史馆与大礼堂", "教学与文化", 362, 62.425, 61.997], ["新华学堂北楼", "教学与文化", 363, 50.394, 39.03], ["初静堂", "教学与文化", 363, 48.832, 44.842], ["西侧教学楼", "教学与文化", 365, 18.124, 49.233], ["新华学堂南楼", "教学与文化", 371, 47.679, 36.739], ["新华学堂西廊", "教学与文化", 375, 43.681, 41.622], ["新华学堂东廊", "教学与文化", 375, 35.271, 35.695], ["体育馆", "体育与场馆", 376, 57.337, 68.72], ["西区网球场", "体育与场馆", 376, 54.095, 89.041], ["西区学堂西廊", "教学与文化", 390, 68.564, 55.84], ["西园湖亭", "水岸与园林", 390, 62.227, 35.885], ["南区网球场", "体育与场馆", 391, 23.91, 30.753], ["南区学堂西院南楼", "教学与文化", 392, 48.235, 28.082], ["南区学堂西院西廊", "教学与文化", 392, 51.262, 32.537], ["西区学堂北楼", "教学与文化", 392, 58.203, 63.497], ["西区学堂南楼", "教学与文化", 393, 61.568, 47.115], ["西区学堂东廊", "教学与文化", 397, 53.391, 60.045], ["南区学堂东院南楼", "教学与文化", 402, 41.125, 26.343], ["南区学堂东院西廊", "教学与文化", 402, 42.81, 31.38], ["南区学堂东院东廊", "教学与文化", 402, 33.923, 31.193], ["南区学堂西院北楼", "教学与文化", 402, 50.421, 35.274], ["南区学堂西院东廊", "教学与文化", 402, 47.549, 31.883], ["南区学堂东院北楼", "教学与文化", 413, 51.952, 30.188], ["状元桥", "水岸与园林", 423, 37.73, 79.684], ["萧友梅艺术馆", "教学与文化", 462, 52.189, 42.349], ["西看台", "体育与场馆", 482, 50.362, 54.295], ["丹心亭（操场南）", "水岸与园林", 496, 74.108, 74.155], ["田径场", "体育与场馆", 511, 43.926, 45.414], ["看台北楼", "教学与文化", 545, 30.403, 39.67], ["慕贞堂", "纪念建筑与校门", 561, 63.92, 55.743], ["天象馆", "体育与场馆", 573, 50.834, 43.168], ["艺术楼", "教学与文化", 574, 15.826, 60.347], ["中山广场西楼", "教学与文化", 600, 67.205, 45.739], ["篮球场", "体育与场馆", 610, 40.41, 67.765], ["东办公楼", "纪念建筑与校门", 620, 36.986, 18.214], ["南门", "纪念建筑与校门", 636, 49.664, 44.217], ["皓东堂", "纪念建筑与校门", 670, 18.499, 40.639], ["寿屏堂", "纪念建筑与校门", 670, 81.536, 41.146]];
+const el=id=>document.getElementById(id),film=el('film'),dot=el('dot'),list=el('list'),cat=el('categories');
+let group='全部',active=null,pending=null;
+function stamp(frame){return '00:'+Math.floor(frame/30).toString().padStart(2,'0')+'.'+Math.floor(frame%30/3)}
+function promptError(){el('alert').hidden=false}
+function draw(){
+ const t=el('find').value.replaceAll(' ','');
+ const rows=data.filter(p=>(group==='全部'||p[1]===group)&&p[0].replaceAll(' ','').includes(t));
+ el('count').textContent=rows.length+' 处';list.replaceChildren();
+ for(const p of rows){
+  const b=document.createElement('button');b.className='row';b.dataset.name=p[0];b.setAttribute('aria-pressed',p===active);
+  const name=document.createElement('b');name.textContent=p[0];const time=document.createElement('small');time.textContent=stamp(p[2]);b.append(name,time);b.onclick=()=>locate(p);list.append(b);
+ }
+ if(!rows.length)list.textContent='未找到匹配项，请切换分组或清空搜索。';
+ list.scrollTop=0;
+}
+function showPin(){
+ if(!active||film.seeking||!film.paused||Math.abs(film.currentTime*30-active[2]-.4)>.65)return;
+ dot.style.left=active[3]+'%';dot.style.top=active[4]+'%';dot.hidden=false;film.controls=false;
+}
+function reset(){
+ active=pending=null;dot.hidden=true;film.controls=true;
+ el('label').textContent='全校飞越';el('stamp').textContent='一镜到底　·　25.1 秒';
+ list.querySelectorAll('[aria-pressed=true]').forEach(b=>b.setAttribute('aria-pressed',false));
+}
+function locate(p){
+ film.pause();dot.hidden=true;active=p;
+ el('label').textContent=p[0];el('stamp').textContent=p[1]+'　·　'+stamp(p[2]);
+ list.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.name===p[0]));
+ if(film.readyState<1){pending=p;if(film.error)promptError();return}
+ pending=null;film.currentTime=(p[2]+.4)/30;showPin();
+}
+for(const n of ['全部','纪念建筑与校门','教学与文化','生活区','体育与场馆','水岸与园林']){
+ const b=document.createElement('button');b.textContent=n;b.setAttribute('aria-pressed',n===group);
+ b.onclick=()=>{group=n;for(const k of cat.children)k.setAttribute('aria-pressed',k===b);draw()};cat.append(b)
+}
+film.onloadedmetadata=()=>{el('alert').hidden=true;if(pending)locate(pending)};
+film.onseeking=()=>{dot.hidden=true;if(active&&Math.abs(film.currentTime*30-active[2]-.4)>.65)reset()};
+film.onseeked=showPin;film.onerror=promptError;if(film.error)promptError();
+film.onplay=()=>{reset();el('play').textContent='暂停'};
+film.onclick=()=>{if(!film.controls&&film.paused)film.play().catch(promptError)};
+film.onpause=()=>{el('play').textContent='播放'};
+el('play').onclick=()=>film.paused?film.play().catch(promptError):film.pause();
+el('restart').onclick=()=>{reset();film.currentTime=0;film.play().catch(promptError)};
+el('half').onclick=()=>{film.playbackRate=film.playbackRate===.5?1:.5};
+film.onratechange=()=>el('half').setAttribute('aria-pressed',film.playbackRate===.5);
+el('find').oninput=draw;draw();
+</script></body></html>
