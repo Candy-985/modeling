@@ -24,6 +24,9 @@ Thumbs.db
 frames/
 stage/
 /heritage_run/archive_pass/
+/heritage_run/original_4k/captured.mp4
+/heritage_run/original_4k/screen_progress.txt
+/heritage_run/original_4k/*.jpg
 /heritage_run/fix39/pre/
 /heritage_run/fix39/patches/
 /heritage_run/fix39/speed/
